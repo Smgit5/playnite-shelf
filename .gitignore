@@ -1,0 +1,20 @@
+# Local Playnite raw export (optional - remove this line if you want it backed up in Git)
+sync/playnite-library.json
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.freebuff/
+
+# Logs / temporary files
+*.log
+*.tmp

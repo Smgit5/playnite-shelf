@@ -1,0 +1,4232 @@
+{
+  "updatedAt": "2026-12-20T16:23:10Z",
+  "games": [
+    {
+      "id": "20-minutes-till-dawn",
+      "name": "20 Minutes Till Dawn",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Role-playing (RPG)",
+        "Shooter",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/20-minutes-till-dawn.webp",
+      "backgroundUrl": "./backgrounds/20-minutes-till-dawn.webp"
+    },
+    {
+      "id": "2064-read-only-memories",
+      "name": "2064: Read Only Memories",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Role-playing (RPG)",
+        "Visual Novel"
+      ],
+      "coverUrl": "./covers/2064-read-only-memories.webp",
+      "backgroundUrl": "./backgrounds/2064-read-only-memories.webp"
+    },
+    {
+      "id": "911-operator",
+      "name": "911 Operator",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/911-operator.webp",
+      "backgroundUrl": "./backgrounds/911-operator.webp"
+    },
+    {
+      "id": "aerial-knight-s-never-yield",
+      "name": "Aerial_Knight's Never Yield",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Music",
+        "Platform"
+      ],
+      "coverUrl": "./covers/aerial-knight-s-never-yield.webp",
+      "backgroundUrl": "./backgrounds/aerial-knight-s-never-yield.webp"
+    },
+    {
+      "id": "alan-wake",
+      "name": "Alan Wake",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2010,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "amnesia-a-machine-for-pigs",
+      "name": "Amnesia: A Machine For Pigs",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/amnesia-a-machine-for-pigs.webp",
+      "backgroundUrl": "./backgrounds/amnesia-a-machine-for-pigs.webp"
+    },
+    {
+      "id": "amnesia-rebirth",
+      "name": "Amnesia: Rebirth",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/amnesia-rebirth.webp",
+      "backgroundUrl": "./backgrounds/amnesia-rebirth.webp"
+    },
+    {
+      "id": "amnesia-the-bunker",
+      "name": "Amnesia: The Bunker",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/amnesia-the-bunker.webp",
+      "backgroundUrl": "./backgrounds/amnesia-the-bunker.webp"
+    },
+    {
+      "id": "among-the-sleep-enhanced-edition",
+      "name": "Among the Sleep - Enhanced Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "ancient-enemy",
+      "name": "Ancient Enemy",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Card & Board Game",
+        "Indie",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/ancient-enemy.webp",
+      "backgroundUrl": "./backgrounds/ancient-enemy.webp"
+    },
+    {
+      "id": "arcade-paradise",
+      "name": "Arcade Paradise",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Puzzle",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/arcade-paradise.webp",
+      "backgroundUrl": "./backgrounds/arcade-paradise.webp"
+    },
+    {
+      "id": "ark-survival-evolved",
+      "name": "ARK: Survival Evolved",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Shooter",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/ark-survival-evolved.webp",
+      "backgroundUrl": "./backgrounds/ark-survival-evolved.webp"
+    },
+    {
+      "id": "ark-survival-of-the-fittest",
+      "name": "ARK: Survival Of The Fittest",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Shooter",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/ark-survival-of-the-fittest.webp",
+      "backgroundUrl": "./backgrounds/ark-survival-of-the-fittest.webp"
+    },
+    {
+      "id": "art-of-rally",
+      "name": "art of rally",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Racing",
+        "Simulator",
+        "Sport"
+      ],
+      "coverUrl": "./covers/art-of-rally.webp",
+      "backgroundUrl": "./backgrounds/art-of-rally.webp"
+    },
+    {
+      "id": "art-of-rally-wallpaper",
+      "name": "art of rally Wallpaper",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "the-beast-inside",
+      "name": "The Beast Inside",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/the-beast-inside.webp",
+      "backgroundUrl": "./backgrounds/the-beast-inside.webp"
+    },
+    {
+      "id": "beholder",
+      "name": "Beholder",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/beholder.webp",
+      "backgroundUrl": "./backgrounds/beholder.webp"
+    },
+    {
+      "id": "beholder-2",
+      "name": "Beholder 2",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/beholder-2.webp",
+      "backgroundUrl": "./backgrounds/beholder-2.webp"
+    },
+    {
+      "id": "bendy-and-the-ink-machine",
+      "name": "Bendy and the Ink Machine",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/bendy-and-the-ink-machine.webp",
+      "backgroundUrl": "./backgrounds/bendy-and-the-ink-machine.webp"
+    },
+    {
+      "id": "bioshock-2-remastered",
+      "name": "BioShock 2 Remastered",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/bioshock-2-remastered.webp",
+      "backgroundUrl": "./backgrounds/bioshock-2-remastered.webp"
+    },
+    {
+      "id": "bioshock-infinite-complete-edition",
+      "name": "BioShock Infinite: Complete Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/bioshock-infinite-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/bioshock-infinite-complete-edition.webp"
+    },
+    {
+      "id": "bioshock-remastered",
+      "name": "BioShock Remastered",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.1,
+      "completionStatus": "Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/bioshock-remastered.webp",
+      "backgroundUrl": "./backgrounds/bioshock-remastered.webp"
+    },
+    {
+      "id": "black-widow-recharged",
+      "name": "Black Widow: Recharged",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Arcade",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/black-widow-recharged.webp",
+      "backgroundUrl": "./backgrounds/black-widow-recharged.webp"
+    },
+    {
+      "id": "blood-west",
+      "name": "Blood West",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/blood-west.webp",
+      "backgroundUrl": "./backgrounds/blood-west.webp"
+    },
+    {
+      "id": "bloons-td-6",
+      "name": "Bloons TD 6",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Strategy",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/bloons-td-6.webp",
+      "backgroundUrl": "./backgrounds/bloons-td-6.webp"
+    },
+    {
+      "id": "bomber-crew",
+      "name": "Bomber Crew",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/bomber-crew.webp",
+      "backgroundUrl": "./backgrounds/bomber-crew.webp"
+    },
+    {
+      "id": "borderlands-2",
+      "name": "Borderlands 2",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2012,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/borderlands-2.webp",
+      "backgroundUrl": "./backgrounds/borderlands-2.webp"
+    },
+    {
+      "id": "borderlands-3",
+      "name": "Borderlands 3",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/borderlands-3.webp",
+      "backgroundUrl": "./backgrounds/borderlands-3.webp"
+    },
+    {
+      "id": "the-bridge",
+      "name": "The Bridge",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Platform",
+        "Puzzle",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/the-bridge.webp",
+      "backgroundUrl": "./backgrounds/the-bridge.webp"
+    },
+    {
+      "id": "brothers-a-tale-of-two-sons",
+      "name": "Brothers - A Tale of Two Sons",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/brothers-a-tale-of-two-sons.webp",
+      "backgroundUrl": "./backgrounds/brothers-a-tale-of-two-sons.webp"
+    },
+    {
+      "id": "bus-simulator-21-next-stop",
+      "name": "Bus Simulator 21 Next Stop",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "call-of-juarez-gunslinger",
+      "name": "Call of Juarez Gunslinger",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/call-of-juarez-gunslinger.webp",
+      "backgroundUrl": "./backgrounds/call-of-juarez-gunslinger.webp"
+    },
+    {
+      "id": "call-of-the-wild-the-angler",
+      "name": "Call of the Wild: The Angler",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Simulator",
+        "Sport"
+      ],
+      "coverUrl": "./covers/call-of-the-wild-the-angler.webp",
+      "backgroundUrl": "./backgrounds/call-of-the-wild-the-angler.webp"
+    },
+    {
+      "id": "the-callisto-protocol",
+      "name": "The Callisto Protocol",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/the-callisto-protocol.webp",
+      "backgroundUrl": "./backgrounds/the-callisto-protocol.webp"
+    },
+    {
+      "id": "car-mechanic-simulator-2018",
+      "name": "Car Mechanic Simulator 2018",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Racing",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/car-mechanic-simulator-2018.webp",
+      "backgroundUrl": "./backgrounds/car-mechanic-simulator-2018.webp"
+    },
+    {
+      "id": "caravan-sandwitch",
+      "name": "Caravan SandWitch",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/caravan-sandwitch.webp",
+      "backgroundUrl": "./backgrounds/caravan-sandwitch.webp"
+    },
+    {
+      "id": "cat-quest",
+      "name": "Cat Quest",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/cat-quest.webp",
+      "backgroundUrl": "./backgrounds/cat-quest.webp"
+    },
+    {
+      "id": "centipede-recharged",
+      "name": "Centipede Recharged",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Arcade",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/centipede-recharged.webp",
+      "backgroundUrl": "./backgrounds/centipede-recharged.webp"
+    },
+    {
+      "id": "chivalry-2",
+      "name": "Chivalry 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/chivalry-2.webp",
+      "backgroundUrl": "./backgrounds/chivalry-2.webp"
+    },
+    {
+      "id": "chivalry-2-public-testing",
+      "name": "Chivalry 2 - Public Testing",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "cities-skylines",
+      "name": "Cities Skylines",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/cities-skylines.webp",
+      "backgroundUrl": "./backgrounds/cities-skylines.webp"
+    },
+    {
+      "id": "city-of-brass",
+      "name": "City of Brass",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/city-of-brass.webp",
+      "backgroundUrl": "./backgrounds/city-of-brass.webp"
+    },
+    {
+      "id": "city-of-gangsters",
+      "name": "City of Gangsters",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie",
+        "Simulator",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/city-of-gangsters.webp",
+      "backgroundUrl": "./backgrounds/city-of-gangsters.webp"
+    },
+    {
+      "id": "company-of-heroes-2",
+      "name": "Company of Heroes 2",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/company-of-heroes-2.webp",
+      "backgroundUrl": "./backgrounds/company-of-heroes-2.webp"
+    },
+    {
+      "id": "control",
+      "name": "Control",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/control.webp",
+      "backgroundUrl": "./backgrounds/control.webp"
+    },
+    {
+      "id": "cook-serve-delicious-3",
+      "name": "Cook, Serve, Delicious! 3?!",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/cook-serve-delicious-3.webp",
+      "backgroundUrl": "./backgrounds/cook-serve-delicious-3.webp"
+    },
+    {
+      "id": "cursed-to-golf",
+      "name": "Cursed to Golf",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Card & Board Game",
+        "Indie",
+        "Puzzle",
+        "Sport"
+      ],
+      "coverUrl": "./covers/cursed-to-golf.webp",
+      "backgroundUrl": "./backgrounds/cursed-to-golf.webp"
+    },
+    {
+      "id": "daemon-x-machina",
+      "name": "DAEMON X MACHINA",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Hack and slash/Beat 'em up",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/daemon-x-machina.webp",
+      "backgroundUrl": "./backgrounds/daemon-x-machina.webp"
+    },
+    {
+      "id": "dakar-desert-rally",
+      "name": "Dakar Desert Rally",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Arcade",
+        "Racing",
+        "Simulator",
+        "Sport"
+      ],
+      "coverUrl": "./covers/dakar-desert-rally.webp",
+      "backgroundUrl": "./backgrounds/dakar-desert-rally.webp"
+    },
+    {
+      "id": "dark-deity",
+      "name": "Dark Deity",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Tactical",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/dark-deity.webp",
+      "backgroundUrl": "./backgrounds/dark-deity.webp"
+    },
+    {
+      "id": "dark-sector",
+      "name": "Dark Sector",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2008,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/dark-sector.webp",
+      "backgroundUrl": "./backgrounds/dark-sector.webp"
+    },
+    {
+      "id": "darkwood",
+      "name": "Darkwood",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/darkwood.webp",
+      "backgroundUrl": "./backgrounds/darkwood.webp"
+    },
+    {
+      "id": "daymare-1998",
+      "name": "Daymare: 1998",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/daymare-1998.webp",
+      "backgroundUrl": "./backgrounds/daymare-1998.webp"
+    },
+    {
+      "id": "dead-by-daylight",
+      "name": "Dead by Daylight",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Strategy"
+      ],
+      "coverUrl": "./covers/dead-by-daylight.webp",
+      "backgroundUrl": "./backgrounds/dead-by-daylight.webp"
+    },
+    {
+      "id": "dead-island-2",
+      "name": "Dead Island 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Hack and slash/Beat 'em up",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/dead-island-2.webp",
+      "backgroundUrl": "./backgrounds/dead-island-2.webp"
+    },
+    {
+      "id": "dead-island-riptide-definitive-edition",
+      "name": "Dead Island Riptide Definitive Edition",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/dead-island-riptide-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/dead-island-riptide-definitive-edition.webp"
+    },
+    {
+      "id": "dear-esther-landmark-edition",
+      "name": "Dear Esther: Landmark Edition",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/dear-esther-landmark-edition.webp",
+      "backgroundUrl": "./backgrounds/dear-esther-landmark-edition.webp"
+    },
+    {
+      "id": "death-stranding",
+      "name": "Death Stranding",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/death-stranding.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "death-stranding-content",
+      "name": "Death Stranding Content",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "death-stranding-digital-soundtrack",
+      "name": "DEATH STRANDING DIGITAL SOUNDTRACK",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "death-s-gambit-afterlife",
+      "name": "Death's Gambit - Afterlife",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Platform",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/death-s-gambit-afterlife.webp",
+      "backgroundUrl": "./backgrounds/death-s-gambit-afterlife.webp"
+    },
+    {
+      "id": "deathloop",
+      "name": "DEATHLOOP",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/deathloop.webp",
+      "backgroundUrl": "./backgrounds/deathloop.webp"
+    },
+    {
+      "id": "deliver-at-all-costs",
+      "name": "Deliver At All Costs",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Racing"
+      ],
+      "coverUrl": "./covers/deliver-at-all-costs.webp",
+      "backgroundUrl": "./backgrounds/deliver-at-all-costs.webp"
+    },
+    {
+      "id": "deliver-us-mars",
+      "name": "Deliver Us Mars",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/deliver-us-mars.webp",
+      "backgroundUrl": "./backgrounds/deliver-us-mars.webp"
+    },
+    {
+      "id": "destiny-2",
+      "name": "Destiny 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/destiny-2.webp",
+      "backgroundUrl": "./backgrounds/destiny-2.webp"
+    },
+    {
+      "id": "deus-ex-mankind-divided",
+      "name": "Deus Ex - Mankind Divided",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/deus-ex-mankind-divided.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "dex",
+      "name": "Dex",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/dex.webp",
+      "backgroundUrl": "./backgrounds/dex.webp"
+    },
+    {
+      "id": "dishonored-definitive-edition",
+      "name": "Dishonored - Definitive Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 2.7,
+      "completionStatus": "Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/dishonored-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/dishonored-definitive-edition.webp"
+    },
+    {
+      "id": "dishonored-death-of-the-outsider",
+      "name": "Dishonored: Death of the Outsider",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/dishonored-death-of-the-outsider.webp",
+      "backgroundUrl": "./backgrounds/dishonored-death-of-the-outsider.webp"
+    },
+    {
+      "id": "dnf-duel",
+      "name": "DNF Duel",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Fighting",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/dnf-duel.webp",
+      "backgroundUrl": "./backgrounds/dnf-duel.webp"
+    },
+    {
+      "id": "doors-paradox",
+      "name": "Doors - Paradox",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/doors-paradox.webp",
+      "backgroundUrl": "./backgrounds/doors-paradox.webp"
+    },
+    {
+      "id": "dragon-age-inquisition-game-of-the-year-edition",
+      "name": "Dragon Age: Inquisition – Game of the Year Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "dream-of-the-star-haven",
+      "name": "Dream of the Star Haven",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/dream-of-the-star-haven.webp",
+      "backgroundUrl": "./backgrounds/dream-of-the-star-haven.webp"
+    },
+    {
+      "id": "dying-light-enhanced-edition",
+      "name": "Dying Light Enhanced Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/dying-light-enhanced-edition.webp",
+      "backgroundUrl": "./backgrounds/dying-light-enhanced-edition.webp"
+    },
+    {
+      "id": "dying-light-the-bozak",
+      "name": "Dying Light The Bozak",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "dying-light-the-following",
+      "name": "Dying Light The Following",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/dying-light-the-following.webp",
+      "backgroundUrl": "./backgrounds/dying-light-the-following.webp"
+    },
+    {
+      "id": "earthlock",
+      "name": "EARTHLOCK",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/earthlock.webp",
+      "backgroundUrl": "./backgrounds/earthlock.webp"
+    },
+    {
+      "id": "the-elder-scrolls-online",
+      "name": "The Elder Scrolls Online",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/the-elder-scrolls-online.webp",
+      "backgroundUrl": "./backgrounds/the-elder-scrolls-online.webp"
+    },
+    {
+      "id": "encased",
+      "name": "Encased",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/encased.webp",
+      "backgroundUrl": "./backgrounds/encased.webp"
+    },
+    {
+      "id": "escape-academy",
+      "name": "Escape Academy",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Visual Novel"
+      ],
+      "coverUrl": "./covers/escape-academy.webp",
+      "backgroundUrl": "./backgrounds/escape-academy.webp"
+    },
+    {
+      "id": "the-escapists",
+      "name": "The Escapists",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/the-escapists.webp",
+      "backgroundUrl": "./backgrounds/the-escapists.webp"
+    },
+    {
+      "id": "europa-universalis-iv",
+      "name": "Europa Universalis IV",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/europa-universalis-iv.webp",
+      "backgroundUrl": "./backgrounds/europa-universalis-iv.webp"
+    },
+    {
+      "id": "evil-dead-the-game",
+      "name": "Evil Dead The Game",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/evil-dead-the-game.webp",
+      "backgroundUrl": "./backgrounds/evil-dead-the-game.webp"
+    },
+    {
+      "id": "the-evil-within-2",
+      "name": "The Evil Within 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/the-evil-within-2.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "eximius-seize-the-frontline",
+      "name": "Eximius: Seize the Frontline",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie",
+        "Real Time Strategy (RTS)",
+        "Shooter",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/eximius-seize-the-frontline.webp",
+      "backgroundUrl": "./backgrounds/eximius-seize-the-frontline.webp"
+    },
+    {
+      "id": "f-i-s-t-forged-in-shadow-torch",
+      "name": "F.I.S.T.: Forged In Shadow Torch",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Platform"
+      ],
+      "coverUrl": "./covers/f-i-s-t-forged-in-shadow-torch.webp",
+      "backgroundUrl": "./backgrounds/f-i-s-t-forged-in-shadow-torch.webp"
+    },
+    {
+      "id": "the-falconeer",
+      "name": "The Falconeer",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Shooter",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/the-falconeer.webp",
+      "backgroundUrl": "./backgrounds/the-falconeer.webp"
+    },
+    {
+      "id": "fallout-2-a-post-nuclear-role-playing-game",
+      "name": "Fallout 2: A Post Nuclear Role Playing Game",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 1998,
+      "genres": [
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/fallout-2-a-post-nuclear-role-playing-game.webp",
+      "backgroundUrl": "./backgrounds/fallout-2-a-post-nuclear-role-playing-game.webp"
+    },
+    {
+      "id": "fallout-3-game-of-the-year-edition",
+      "name": "Fallout 3: Game of the Year Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2009,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/fallout-3-game-of-the-year-edition.webp",
+      "backgroundUrl": "./backgrounds/fallout-3-game-of-the-year-edition.webp"
+    },
+    {
+      "id": "fallout-new-vegas-courier-s-stash",
+      "name": "Fallout New Vegas: Courier's Stash",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-new-vegas-dead-money",
+      "name": "Fallout New Vegas: Dead Money",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-new-vegas-gun-runners-arsenal",
+      "name": "Fallout New Vegas: Gun Runners’ Arsenal",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-new-vegas-honest-hearts",
+      "name": "Fallout New Vegas: Honest Hearts",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-new-vegas-lonesome-road",
+      "name": "Fallout New Vegas: Lonesome Road",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-new-vegas-old-world-blues",
+      "name": "Fallout New Vegas: Old World Blues",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "fallout-tactics-brotherhood-of-steel",
+      "name": "Fallout Tactics: Brotherhood of Steel",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2001,
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/fallout-tactics-brotherhood-of-steel.webp",
+      "backgroundUrl": "./backgrounds/fallout-tactics-brotherhood-of-steel.webp"
+    },
+    {
+      "id": "fallout-a-post-nuclear-role-playing-game",
+      "name": "Fallout: A Post Nuclear Role Playing Game",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 1997,
+      "genres": [
+        "Role-playing (RPG)",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/fallout-a-post-nuclear-role-playing-game.webp",
+      "backgroundUrl": "./backgrounds/fallout-a-post-nuclear-role-playing-game.webp"
+    },
+    {
+      "id": "fallout-new-vegas",
+      "name": "Fallout: New Vegas",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2010,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/fallout-new-vegas.webp",
+      "backgroundUrl": "./backgrounds/fallout-new-vegas.webp"
+    },
+    {
+      "id": "the-first-templar-special-edition",
+      "name": "The First Templar - Special Edition",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2011,
+      "genres": [
+        "Adventure"
+      ],
+      "coverUrl": "./covers/the-first-templar-special-edition.webp",
+      "backgroundUrl": "./backgrounds/the-first-templar-special-edition.webp"
+    },
+    {
+      "id": "five-nights-at-freddy-s-into-the-pit",
+      "name": "Five Nights at Freddy's: Into the Pit",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/five-nights-at-freddy-s-into-the-pit.webp",
+      "backgroundUrl": "./backgrounds/five-nights-at-freddy-s-into-the-pit.webp"
+    },
+    {
+      "id": "flashback",
+      "name": "Flashback",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/flashback.webp",
+      "backgroundUrl": "./backgrounds/flashback.webp"
+    },
+    {
+      "id": "flatout",
+      "name": "FlatOut",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2004,
+      "genres": [
+        "Racing",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/flatout.webp",
+      "backgroundUrl": "./backgrounds/flatout.webp"
+    },
+    {
+      "id": "the-forest-quartet",
+      "name": "The Forest Quartet",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Music",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/the-forest-quartet.webp",
+      "backgroundUrl": "./backgrounds/the-forest-quartet.webp"
+    },
+    {
+      "id": "galactic-civilizations-iii",
+      "name": "Galactic Civilizations III",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Indie",
+        "Simulator",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/galactic-civilizations-iii.webp",
+      "backgroundUrl": "./backgrounds/galactic-civilizations-iii.webp"
+    },
+    {
+      "id": "galactic-civilizations-iii-test-branch",
+      "name": "Galactic Civilizations III (Test branch)",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Indie",
+        "Simulator",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/galactic-civilizations-iii-test-branch.webp",
+      "backgroundUrl": "./backgrounds/galactic-civilizations-iii-test-branch.webp"
+    },
+    {
+      "id": "a-game-of-thrones-the-board-game-digital-edition",
+      "name": "A Game Of Thrones: The Board Game Digital Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Card & Board Game",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/a-game-of-thrones-the-board-game-digital-edition.webp",
+      "backgroundUrl": "./backgrounds/a-game-of-thrones-the-board-game-digital-edition.webp"
+    },
+    {
+      "id": "genshin-impact",
+      "name": "Genshin Impact",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/genshin-impact.webp",
+      "backgroundUrl": "./backgrounds/genshin-impact.webp"
+    },
+    {
+      "id": "ghost-of-a-tale",
+      "name": "Ghost of a Tale",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/ghost-of-a-tale.webp",
+      "backgroundUrl": "./backgrounds/ghost-of-a-tale.webp"
+    },
+    {
+      "id": "ghostrunner",
+      "name": "Ghostrunner",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 5.7,
+      "completionStatus": "Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Platform",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/ghostrunner.webp",
+      "backgroundUrl": "./backgrounds/ghostrunner.webp"
+    },
+    {
+      "id": "ghostrunner-2",
+      "name": "Ghostrunner 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Hack and slash/Beat 'em up",
+        "Platform",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/ghostrunner-2.webp",
+      "backgroundUrl": "./backgrounds/ghostrunner-2.webp"
+    },
+    {
+      "id": "ghostwire-tokyo",
+      "name": "Ghostwire Tokyo",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure"
+      ],
+      "coverUrl": "./covers/ghostwire-tokyo.webp",
+      "backgroundUrl": "./backgrounds/ghostwire-tokyo.webp"
+    },
+    {
+      "id": "ghostwire-tokyo-spider-s-thread-soundtrack",
+      "name": "Ghostwire: Tokyo - Spider's Thread Soundtrack",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "gigabash",
+      "name": "GigaBash",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Arcade",
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie"
+      ],
+      "coverUrl": "./covers/gigabash.webp",
+      "backgroundUrl": "./backgrounds/gigabash.webp"
+    },
+    {
+      "id": "gigantic-rampage-edition",
+      "name": "Gigantic: Rampage Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "MOBA"
+      ],
+      "coverUrl": "./covers/gigantic-rampage-edition.webp",
+      "backgroundUrl": "./backgrounds/gigantic-rampage-edition.webp"
+    },
+    {
+      "id": "gigapocalypse",
+      "name": "Gigapocalypse",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Arcade",
+        "Hack and slash/Beat 'em up",
+        "Indie",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/gigapocalypse.webp",
+      "backgroundUrl": "./backgrounds/gigapocalypse.webp"
+    },
+    {
+      "id": "godfall",
+      "name": "Godfall",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/godfall.webp",
+      "backgroundUrl": "./backgrounds/godfall.webp"
+    },
+    {
+      "id": "gods-will-fall",
+      "name": "Gods Will Fall",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Fighting",
+        "Hack and slash/Beat 'em up"
+      ],
+      "coverUrl": "./covers/gods-will-fall.webp",
+      "backgroundUrl": "./backgrounds/gods-will-fall.webp"
+    },
+    {
+      "id": "golden-light",
+      "name": "Golden Light",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/golden-light.webp",
+      "backgroundUrl": "./backgrounds/golden-light.webp"
+    },
+    {
+      "id": "guacamelee-2",
+      "name": "Guacamelee! 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/guacamelee-2.webp",
+      "backgroundUrl": "./backgrounds/guacamelee-2.webp"
+    },
+    {
+      "id": "guacamelee-super-turbo-championship-edition",
+      "name": "Guacamelee! Super Turbo Championship Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/guacamelee-super-turbo-championship-edition.webp",
+      "backgroundUrl": "./backgrounds/guacamelee-super-turbo-championship-edition.webp"
+    },
+    {
+      "id": "guild-of-dungeoneering",
+      "name": "Guild of Dungeoneering",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Card & Board Game",
+        "Indie",
+        "Quiz/Trivia",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/guild-of-dungeoneering.webp",
+      "backgroundUrl": "./backgrounds/guild-of-dungeoneering.webp"
+    },
+    {
+      "id": "half-life-2",
+      "name": "Half-Life 2",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2004,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/half-life-2.webp",
+      "backgroundUrl": "./backgrounds/half-life-2.webp"
+    },
+    {
+      "id": "half-life-2-deathmatch",
+      "name": "Half-Life 2: Deathmatch",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2004,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/half-life-2-deathmatch.webp",
+      "backgroundUrl": "./backgrounds/half-life-2-deathmatch.webp"
+    },
+    {
+      "id": "half-life-deathmatch-source",
+      "name": "Half-Life Deathmatch: Source",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2006,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/half-life-deathmatch-source.webp",
+      "backgroundUrl": "./backgrounds/half-life-deathmatch-source.webp"
+    },
+    {
+      "id": "happy-game",
+      "name": "Happy Game",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/happy-game.webp",
+      "backgroundUrl": "./backgrounds/happy-game.webp"
+    },
+    {
+      "id": "hd-wallpaper",
+      "name": "HD Wallpaper",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "heart-fragment",
+      "name": "Heart Fragment",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Visual Novel"
+      ],
+      "coverUrl": "./covers/heart-fragment.webp",
+      "backgroundUrl": "./backgrounds/heart-fragment.webp"
+    },
+    {
+      "id": "hell-let-loose",
+      "name": "Hell Let Loose",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Indie",
+        "Shooter",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/hell-let-loose.webp",
+      "backgroundUrl": "./backgrounds/hell-let-loose.webp"
+    },
+    {
+      "id": "hogwarts-legacy",
+      "name": "Hogwarts Legacy",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/hogwarts-legacy.webp",
+      "backgroundUrl": "./backgrounds/hogwarts-legacy.webp"
+    },
+    {
+      "id": "hogwarts-legacy-creator-kit",
+      "name": "Hogwarts Legacy Creator Kit",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "horizon-chase-turbo",
+      "name": "Horizon Chase Turbo",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 2.1,
+      "completionStatus": "Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Racing",
+        "Sport"
+      ],
+      "coverUrl": "./covers/horizon-chase-turbo.webp",
+      "backgroundUrl": "./backgrounds/horizon-chase-turbo.webp"
+    },
+    {
+      "id": "hot-wheels-unleashed",
+      "name": "HOT WHEELS UNLEASHED",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Arcade",
+        "Racing"
+      ],
+      "coverUrl": "./covers/hot-wheels-unleashed.webp",
+      "backgroundUrl": "./backgrounds/hot-wheels-unleashed.webp"
+    },
+    {
+      "id": "human-resource-machine",
+      "name": "Human Resource Machine",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Indie",
+        "Puzzle",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/human-resource-machine.webp",
+      "backgroundUrl": "./backgrounds/human-resource-machine.webp"
+    },
+    {
+      "id": "idle-champions-of-the-forgotten-realms",
+      "name": "Idle Champions of the Forgotten Realms",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/idle-champions-of-the-forgotten-realms.webp",
+      "backgroundUrl": "./backgrounds/idle-champions-of-the-forgotten-realms.webp"
+    },
+    {
+      "id": "in-sound-mind",
+      "name": "In Sound Mind",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/in-sound-mind.webp",
+      "backgroundUrl": "./backgrounds/in-sound-mind.webp"
+    },
+    {
+      "id": "in-truck-driving",
+      "name": "IN TRUCK DRIVING",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Racing",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/in-truck-driving.webp",
+      "backgroundUrl": "./backgrounds/in-truck-driving.webp"
+    },
+    {
+      "id": "industria",
+      "name": "INDUSTRIA",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/industria.webp",
+      "backgroundUrl": "./backgrounds/industria.webp"
+    },
+    {
+      "id": "infinifactory",
+      "name": "Infinifactory",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Indie",
+        "Puzzle",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/infinifactory.webp",
+      "backgroundUrl": "./backgrounds/infinifactory.webp"
+    },
+    {
+      "id": "insurmountable",
+      "name": "Insurmountable",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/insurmountable.webp",
+      "backgroundUrl": "./backgrounds/insurmountable.webp"
+    },
+    {
+      "id": "invincible-presents-atom-eve",
+      "name": "Invincible Presents: Atom Eve",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Visual Novel"
+      ],
+      "coverUrl": "./covers/invincible-presents-atom-eve.webp",
+      "backgroundUrl": "./backgrounds/invincible-presents-atom-eve.webp"
+    },
+    {
+      "id": "jitsu-squad",
+      "name": "Jitsu Squad",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie"
+      ],
+      "coverUrl": "./covers/jitsu-squad.webp",
+      "backgroundUrl": "./backgrounds/jitsu-squad.webp"
+    },
+    {
+      "id": "jotun-valhalla-edition",
+      "name": "Jotun Valhalla Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "jurassic-world-evolution-2",
+      "name": "Jurassic World Evolution 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/jurassic-world-evolution-2.webp",
+      "backgroundUrl": "./backgrounds/jurassic-world-evolution-2.webp"
+    },
+    {
+      "id": "just-die-already",
+      "name": "Just Die Already",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/just-die-already.webp",
+      "backgroundUrl": "./backgrounds/just-die-already.webp"
+    },
+    {
+      "id": "keo",
+      "name": "KEO",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie",
+        "Racing"
+      ],
+      "coverUrl": "./covers/keo.webp",
+      "backgroundUrl": "./backgrounds/keo.webp"
+    },
+    {
+      "id": "kid-a-mnesia-exhibition",
+      "name": "KID A MNESIA EXHIBITION",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Music"
+      ],
+      "coverUrl": "./covers/kid-a-mnesia-exhibition.webp",
+      "backgroundUrl": "./backgrounds/kid-a-mnesia-exhibition.webp"
+    },
+    {
+      "id": "kill-knight",
+      "name": "KILL KNIGHT",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/kill-knight.webp",
+      "backgroundUrl": "./backgrounds/kill-knight.webp"
+    },
+    {
+      "id": "killing-floor-2",
+      "name": "Killing Floor 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/killing-floor-2.webp",
+      "backgroundUrl": "./backgrounds/killing-floor-2.webp"
+    },
+    {
+      "id": "killingfloor2beta",
+      "name": "KillingFloor2Beta",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "kingdom-come-deliverance",
+      "name": "Kingdom Come Deliverance",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/kingdom-come-deliverance.webp",
+      "backgroundUrl": "./backgrounds/kingdom-come-deliverance.webp"
+    },
+    {
+      "id": "knightfall-a-daring-journey",
+      "name": "Knightfall: A Daring Journey",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Indie",
+        "Racing"
+      ],
+      "coverUrl": "./covers/knightfall-a-daring-journey.webp",
+      "backgroundUrl": "./backgrounds/knightfall-a-daring-journey.webp"
+    },
+    {
+      "id": "lacuna-a-sci-fi-noir-adventure",
+      "name": "Lacuna – A Sci-Fi Noir Adventure",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/lacuna-a-sci-fi-noir-adventure.webp",
+      "backgroundUrl": "./backgrounds/lacuna-a-sci-fi-noir-adventure.webp"
+    },
+    {
+      "id": "the-last-stand-aftermath",
+      "name": "The Last Stand: Aftermath",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/the-last-stand-aftermath.webp",
+      "backgroundUrl": "./backgrounds/the-last-stand-aftermath.webp"
+    },
+    {
+      "id": "lego-star-wars-the-skywalker-saga",
+      "name": "LEGO Star Wars: The Skywalker Saga",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/lego-star-wars-the-skywalker-saga.webp",
+      "backgroundUrl": "./backgrounds/lego-star-wars-the-skywalker-saga.webp"
+    },
+    {
+      "id": "limbo",
+      "name": "Limbo",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2012,
+      "genres": [
+        "Adventure"
+      ],
+      "coverUrl": "./covers/limbo.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "lisa-the-joyful-definitive-edition",
+      "name": "LISA: The Joyful - Definitive Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/lisa-the-joyful-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/lisa-the-joyful-definitive-edition.webp"
+    },
+    {
+      "id": "lisa-the-painful-definitive-edition",
+      "name": "LISA: The Painful - Definitive Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Platform",
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/lisa-the-painful-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/lisa-the-painful-definitive-edition.webp"
+    },
+    {
+      "id": "loop-hero",
+      "name": "Loop Hero",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Card & Board Game",
+        "Indie",
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/loop-hero.webp",
+      "backgroundUrl": "./backgrounds/loop-hero.webp"
+    },
+    {
+      "id": "the-lord-of-the-rings-return-to-moria",
+      "name": "The Lord of The Rings Return to Moria",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/the-lord-of-the-rings-return-to-moria.webp",
+      "backgroundUrl": "./backgrounds/the-lord-of-the-rings-return-to-moria.webp"
+    },
+    {
+      "id": "lost-castle",
+      "name": "Lost Castle",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Fighting",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/lost-castle.webp",
+      "backgroundUrl": "./backgrounds/lost-castle.webp"
+    },
+    {
+      "id": "love",
+      "name": "LOVE",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Platform"
+      ],
+      "coverUrl": "./covers/love.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "mafia",
+      "name": "Mafia",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2002,
+      "genres": [
+        "Adventure",
+        "Fighting",
+        "Racing",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/mafia.webp",
+      "backgroundUrl": "./backgrounds/mafia.webp"
+    },
+    {
+      "id": "mages-of-mystralia",
+      "name": "Mages of Mystralia",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/mages-of-mystralia.webp",
+      "backgroundUrl": "./backgrounds/mages-of-mystralia.webp"
+    },
+    {
+      "id": "maid-of-sker",
+      "name": "Maid of Sker",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/maid-of-sker.webp",
+      "backgroundUrl": "./backgrounds/maid-of-sker.webp"
+    },
+    {
+      "id": "maneater",
+      "name": "Maneater",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/maneater.webp",
+      "backgroundUrl": "./backgrounds/maneater.webp"
+    },
+    {
+      "id": "marvel-s-guardians-of-the-galaxy",
+      "name": "Marvel's Guardians of the Galaxy",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/marvel-s-guardians-of-the-galaxy.webp",
+      "backgroundUrl": "./backgrounds/marvel-s-guardians-of-the-galaxy.webp"
+    },
+    {
+      "id": "marvel-s-guardians-of-the-galaxy-social-lord-outfit",
+      "name": "Marvel's Guardians of the Galaxy: Social-Lord Outfit",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "marvel-s-midnight-suns",
+      "name": "Marvel's Midnight Suns",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/marvel-s-midnight-suns.webp",
+      "backgroundUrl": "./backgrounds/marvel-s-midnight-suns.webp"
+    },
+    {
+      "id": "melvor-idle",
+      "name": "Melvor Idle",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Point-and-click",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/melvor-idle.webp",
+      "backgroundUrl": "./backgrounds/melvor-idle.webp"
+    },
+    {
+      "id": "metro-last-light-redux",
+      "name": "Metro Last Light Redux",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/metro-last-light-redux.webp",
+      "backgroundUrl": "./backgrounds/metro-last-light-redux.webp"
+    },
+    {
+      "id": "metro-last-light-complete-edition",
+      "name": "Metro: Last Light Complete Edition",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/metro-last-light-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/metro-last-light-complete-edition.webp"
+    },
+    {
+      "id": "midnight-ghost-hunt",
+      "name": "Midnight Ghost Hunt",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Indie"
+      ],
+      "coverUrl": "./covers/midnight-ghost-hunt.webp",
+      "backgroundUrl": "./backgrounds/midnight-ghost-hunt.webp"
+    },
+    {
+      "id": "mighty-fight-federation",
+      "name": "Mighty Fight Federation",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Arcade",
+        "Fighting",
+        "Indie"
+      ],
+      "coverUrl": "./covers/mighty-fight-federation.webp",
+      "backgroundUrl": "./backgrounds/mighty-fight-federation.webp"
+    },
+    {
+      "id": "model-builder",
+      "name": "Model Builder",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Indie",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/model-builder.webp",
+      "backgroundUrl": "./backgrounds/model-builder.webp"
+    },
+    {
+      "id": "mordhau",
+      "name": "MORDHAU",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie"
+      ],
+      "coverUrl": "./covers/mordhau.webp",
+      "backgroundUrl": "./backgrounds/mordhau.webp"
+    },
+    {
+      "id": "mortal-shell",
+      "name": "Mortal Shell",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/mortal-shell.webp",
+      "backgroundUrl": "./backgrounds/mortal-shell.webp"
+    },
+    {
+      "id": "mortal-shell-tech-beta",
+      "name": "Mortal Shell Tech Beta",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "mortal-shell-rotting-christ-pack",
+      "name": "Mortal Shell: Rotting Christ Pack",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "moving-out",
+      "name": "Moving Out",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/moving-out.webp",
+      "backgroundUrl": "./backgrounds/moving-out.webp"
+    },
+    {
+      "id": "murder-by-numbers",
+      "name": "Murder by Numbers",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Indie",
+        "Puzzle",
+        "Visual Novel"
+      ],
+      "coverUrl": "./covers/murder-by-numbers.webp",
+      "backgroundUrl": "./backgrounds/murder-by-numbers.webp"
+    },
+    {
+      "id": "mutant-year-zero-road-to-eden",
+      "name": "Mutant Year Zero Road to Eden",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/mutant-year-zero-road-to-eden.webp",
+      "backgroundUrl": "./backgrounds/mutant-year-zero-road-to-eden.webp"
+    },
+    {
+      "id": "my-time-at-sandrock",
+      "name": "My Time at Sandrock",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/my-time-at-sandrock.webp",
+      "backgroundUrl": "./backgrounds/my-time-at-sandrock.webp"
+    },
+    {
+      "id": "my-time-at-sandrock-multiplayer",
+      "name": "My Time at Sandrock Multiplayer",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "neon-abyss",
+      "name": "Neon Abyss",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/neon-abyss.webp",
+      "backgroundUrl": "./backgrounds/neon-abyss.webp"
+    },
+    {
+      "id": "never-alone-kisima-ingitchuna",
+      "name": "Never Alone (Kisima Ingitchuna)",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/never-alone-kisima-ingitchuna.webp",
+      "backgroundUrl": "./backgrounds/never-alone-kisima-ingitchuna.webp"
+    },
+    {
+      "id": "nioh-the-complete-edition",
+      "name": "Nioh: The Complete Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Hack and slash/Beat 'em up",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/nioh-the-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/nioh-the-complete-edition.webp"
+    },
+    {
+      "id": "ogu-and-the-secret-forest",
+      "name": "Ogu and the Secret Forest",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/ogu-and-the-secret-forest.webp",
+      "backgroundUrl": "./backgrounds/ogu-and-the-secret-forest.webp"
+    },
+    {
+      "id": "the-operator",
+      "name": "The Operator",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Puzzle",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/the-operator.webp",
+      "backgroundUrl": "./backgrounds/the-operator.webp"
+    },
+    {
+      "id": "orcs-must-die-3",
+      "name": "Orcs Must Die! 3",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Shooter",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/orcs-must-die-3.webp",
+      "backgroundUrl": "./backgrounds/orcs-must-die-3.webp"
+    },
+    {
+      "id": "out-of-line",
+      "name": "Out of Line",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/out-of-line.webp",
+      "backgroundUrl": "./backgrounds/out-of-line.webp"
+    },
+    {
+      "id": "the-outer-worlds",
+      "name": "The Outer Worlds",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/the-outer-worlds.webp",
+      "backgroundUrl": "./backgrounds/the-outer-worlds.webp"
+    },
+    {
+      "id": "the-outer-worlds-spacer-s-choice-edition",
+      "name": "The Outer Worlds: Spacer's Choice Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/the-outer-worlds-spacer-s-choice-edition.webp",
+      "backgroundUrl": "./backgrounds/the-outer-worlds-spacer-s-choice-edition.webp"
+    },
+    {
+      "id": "paradigm",
+      "name": "Paradigm",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click"
+      ],
+      "coverUrl": "./covers/paradigm.webp",
+      "backgroundUrl": "./backgrounds/paradigm.webp"
+    },
+    {
+      "id": "pathfinder-kingmaker-enhanced-plus-edition",
+      "name": "Pathfinder Kingmaker - Enhanced Plus Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Role-playing (RPG)",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/pathfinder-kingmaker-enhanced-plus-edition.webp",
+      "backgroundUrl": "./backgrounds/pathfinder-kingmaker-enhanced-plus-edition.webp"
+    },
+    {
+      "id": "payday-2",
+      "name": "PAYDAY 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Role-playing (RPG)",
+        "Shooter",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/payday-2.webp",
+      "backgroundUrl": "./backgrounds/payday-2.webp"
+    },
+    {
+      "id": "phantom-project",
+      "name": "Phantom Project",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie"
+      ],
+      "coverUrl": "./covers/phantom-project.webp",
+      "backgroundUrl": "./backgrounds/phantom-project.webp"
+    },
+    {
+      "id": "a-plague-tale-innocence",
+      "name": "A Plague Tale: Innocence",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 7.7,
+      "completionStatus": "Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/a-plague-tale-innocence.webp",
+      "backgroundUrl": "./backgrounds/a-plague-tale-innocence.webp"
+    },
+    {
+      "id": "predecessor",
+      "name": "Predecessor",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "press-any-button",
+      "name": "Press Any Button",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Arcade",
+        "Indie"
+      ],
+      "coverUrl": "./covers/press-any-button.webp",
+      "backgroundUrl": "./backgrounds/press-any-button.webp"
+    },
+    {
+      "id": "prey",
+      "name": "PREY",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/prey.webp",
+      "backgroundUrl": "./backgrounds/prey.webp"
+    },
+    {
+      "id": "prison-architect",
+      "name": "Prison Architect",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/prison-architect.webp",
+      "backgroundUrl": "./backgrounds/prison-architect.webp"
+    },
+    {
+      "id": "rc-revolution-high-voltage",
+      "name": "RC Revolution: High Voltage",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Racing",
+        "Sport"
+      ],
+      "coverUrl": "./covers/rc-revolution-high-voltage.webp",
+      "backgroundUrl": "./backgrounds/rc-revolution-high-voltage.webp"
+    },
+    {
+      "id": "redout-enhanced-edition",
+      "name": "Redout: Enhanced Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "relicta",
+      "name": "Relicta",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/relicta.webp",
+      "backgroundUrl": "./backgrounds/relicta.webp"
+    },
+    {
+      "id": "remnant-from-the-ashes",
+      "name": "Remnant: From the Ashes",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/remnant-from-the-ashes.webp",
+      "backgroundUrl": "./backgrounds/remnant-from-the-ashes.webp"
+    },
+    {
+      "id": "ring-of-pain",
+      "name": "Ring of Pain",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Card & Board Game",
+        "Indie",
+        "Role-playing (RPG)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/ring-of-pain.webp",
+      "backgroundUrl": "./backgrounds/ring-of-pain.webp"
+    },
+    {
+      "id": "rise-of-the-tomb-raider-20-year-celebration",
+      "name": "Rise of the Tomb Raider: 20 Year Celebration",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/rise-of-the-tomb-raider-20-year-celebration.webp",
+      "backgroundUrl": "./backgrounds/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+      "id": "riverbond",
+      "name": "Riverbond",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie"
+      ],
+      "coverUrl": "./covers/riverbond.webp",
+      "backgroundUrl": "./backgrounds/riverbond.webp"
+    },
+    {
+      "id": "rocket-league",
+      "name": "Rocket League",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Indie",
+        "Racing",
+        "Sport"
+      ],
+      "coverUrl": "./covers/rocket-league.webp",
+      "backgroundUrl": "./backgrounds/rocket-league.webp"
+    },
+    {
+      "id": "rogue-legacy",
+      "name": "Rogue Legacy",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/rogue-legacy.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "sail-forth",
+      "name": "Sail Forth",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Racing",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/sail-forth.webp",
+      "backgroundUrl": "./backgrounds/sail-forth.webp"
+    },
+    {
+      "id": "saints-row",
+      "name": "Saints Row",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/saints-row.webp",
+      "backgroundUrl": "./backgrounds/saints-row.webp"
+    },
+    {
+      "id": "saints-row-iv-re-elected",
+      "name": "Saints Row IV Re-Elected",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/saints-row-iv-re-elected.webp",
+      "backgroundUrl": "./backgrounds/saints-row-iv-re-elected.webp"
+    },
+    {
+      "id": "saints-row-the-third-remastered",
+      "name": "Saints Row The Third Remastered",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Racing",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/saints-row-the-third-remastered.webp",
+      "backgroundUrl": "./backgrounds/saints-row-the-third-remastered.webp"
+    },
+    {
+      "id": "salt-and-sanctuary",
+      "name": "Salt and Sanctuary",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/salt-and-sanctuary.webp",
+      "backgroundUrl": "./backgrounds/salt-and-sanctuary.webp"
+    },
+    {
+      "id": "samorost-3",
+      "name": "Samorost 3",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/samorost-3.webp",
+      "backgroundUrl": "./backgrounds/samorost-3.webp"
+    },
+    {
+      "id": "saturnalia",
+      "name": "Saturnalia",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/saturnalia.webp",
+      "backgroundUrl": "./backgrounds/saturnalia.webp"
+    },
+    {
+      "id": "second-extinction",
+      "name": "Second Extinction",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Shooter"
+      ],
+      "coverUrl": "./covers/second-extinction.webp",
+      "backgroundUrl": "./backgrounds/second-extinction.webp"
+    },
+    {
+      "id": "selections-of-titan-art-book",
+      "name": "SELECTIONS OF TITAN ART BOOK",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "severed-steel",
+      "name": "Severed Steel",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 2.1,
+      "completionStatus": "Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Indie",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/severed-steel.webp",
+      "backgroundUrl": "./backgrounds/severed-steel.webp"
+    },
+    {
+      "id": "severed-steel-artbook",
+      "name": "Severed Steel - Artbook",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "shadow-of-the-tomb-raider-definitive-edition",
+      "name": "Shadow of the Tomb Raider: Definitive Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/shadow-of-the-tomb-raider-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+      "id": "sheltered",
+      "name": "Sheltered",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Indie",
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/sheltered.webp",
+      "backgroundUrl": "./backgrounds/sheltered.webp"
+    },
+    {
+      "id": "shenmue-3",
+      "name": "Shenmue 3",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/shenmue-3.webp",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "sid-meier-s-civilization-vi",
+      "name": "Sid Meier's Civilization VI",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Simulator",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/sid-meier-s-civilization-vi.webp",
+      "backgroundUrl": "./backgrounds/sid-meier-s-civilization-vi.webp"
+    },
+    {
+      "id": "sifu",
+      "name": "Sifu",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Fighting",
+        "Hack and slash/Beat 'em up",
+        "Indie"
+      ],
+      "coverUrl": "./covers/sifu.webp",
+      "backgroundUrl": "./backgrounds/sifu.webp"
+    },
+    {
+      "id": "the-silent-age",
+      "name": "The Silent Age",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2013,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Point-and-click",
+        "Puzzle",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/the-silent-age.webp",
+      "backgroundUrl": "./backgrounds/the-silent-age.webp"
+    },
+    {
+      "id": "snakebird-complete",
+      "name": "Snakebird Complete",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/snakebird-complete.webp",
+      "backgroundUrl": "./backgrounds/snakebird-complete.webp"
+    },
+    {
+      "id": "soulstice",
+      "name": "Soulstice",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Hack and slash/Beat 'em up",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/soulstice.webp",
+      "backgroundUrl": "./backgrounds/soulstice.webp"
+    },
+    {
+      "id": "south-of-the-circle",
+      "name": "South of the Circle",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Point-and-click"
+      ],
+      "coverUrl": "./covers/south-of-the-circle.webp",
+      "backgroundUrl": "./backgrounds/south-of-the-circle.webp"
+    },
+    {
+      "id": "the-spirit-and-the-mouse",
+      "name": "The Spirit and the Mouse",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/the-spirit-and-the-mouse.webp",
+      "backgroundUrl": "./backgrounds/the-spirit-and-the-mouse.webp"
+    },
+    {
+      "id": "star-wars-the-old-republic",
+      "name": "STAR WARS: The Old Republic",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2011,
+      "genres": [
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/star-wars-the-old-republic.webp",
+      "backgroundUrl": "./backgrounds/star-wars-the-old-republic.webp"
+    },
+    {
+      "id": "the-stone-of-madness",
+      "name": "The Stone of Madness",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/the-stone-of-madness.webp",
+      "backgroundUrl": "./backgrounds/the-stone-of-madness.webp"
+    },
+    {
+      "id": "styx-shards-of-darkness",
+      "name": "Styx: Shards of Darkness",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/styx-shards-of-darkness.webp",
+      "backgroundUrl": "./backgrounds/styx-shards-of-darkness.webp"
+    },
+    {
+      "id": "submerged-hidden-depths",
+      "name": "Submerged Hidden Depths",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/submerged-hidden-depths.webp",
+      "backgroundUrl": "./backgrounds/submerged-hidden-depths.webp"
+    },
+    {
+      "id": "surviving-the-aftermath",
+      "name": "Surviving the Aftermath",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/surviving-the-aftermath.webp",
+      "backgroundUrl": "./backgrounds/surviving-the-aftermath.webp"
+    },
+    {
+      "id": "syberia",
+      "name": "Syberia",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2002,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/syberia.webp",
+      "backgroundUrl": "./backgrounds/syberia.webp"
+    },
+    {
+      "id": "syberia-2",
+      "name": "Syberia 2",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2004,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/syberia-2.webp",
+      "backgroundUrl": "./backgrounds/syberia-2.webp"
+    },
+    {
+      "id": "system-shock-2-25th-anniversary-remaster",
+      "name": "System Shock 2: 25th Anniversary Remaster",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/system-shock-2-25th-anniversary-remaster.webp",
+      "backgroundUrl": "./backgrounds/system-shock-2-25th-anniversary-remaster.webp"
+    },
+    {
+      "id": "tandem-a-tale-of-shadows",
+      "name": "Tandem A Tale of Shadows",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/tandem-a-tale-of-shadows.webp",
+      "backgroundUrl": "./backgrounds/tandem-a-tale-of-shadows.webp"
+    },
+    {
+      "id": "tell-me-why",
+      "name": "Tell Me Why",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure"
+      ],
+      "coverUrl": "./covers/tell-me-why.webp",
+      "backgroundUrl": "./backgrounds/tell-me-why.webp"
+    },
+    {
+      "id": "terraforming-mars",
+      "name": "Terraforming Mars",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/terraforming-mars.webp",
+      "backgroundUrl": "./backgrounds/terraforming-mars.webp"
+    },
+    {
+      "id": "thehunter-call-of-the-wild",
+      "name": "theHunter: Call of the Wild",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Shooter",
+        "Simulator",
+        "Sport",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/thehunter-call-of-the-wild.webp",
+      "backgroundUrl": "./backgrounds/thehunter-call-of-the-wild.webp"
+    },
+    {
+      "id": "thief",
+      "name": "Thief",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/thief.webp",
+      "backgroundUrl": "./backgrounds/thief.webp"
+    },
+    {
+      "id": "tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure",
+      "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure.webp",
+      "backgroundUrl": "./backgrounds/tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure.webp"
+    },
+    {
+      "id": "tiny-tina-s-wonderlands",
+      "name": "Tiny Tina's Wonderlands",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/tiny-tina-s-wonderlands.webp",
+      "backgroundUrl": "./backgrounds/tiny-tina-s-wonderlands.webp"
+    },
+    {
+      "id": "toem",
+      "name": "TOEM",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/toem.webp",
+      "backgroundUrl": "./backgrounds/toem.webp"
+    },
+    {
+      "id": "tomb-raider-game-of-the-year-edition",
+      "name": "Tomb Raider GAME OF THE YEAR EDITION",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Platform",
+        "Puzzle",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/tomb-raider-game-of-the-year-edition.webp",
+      "backgroundUrl": "./backgrounds/tomb-raider-game-of-the-year-edition.webp"
+    },
+    {
+      "id": "tomb-raider-i-iii-remastered-starring-lara-croft",
+      "name": "Tomb Raider I-III Remastered Starring Lara Croft",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "total-war-warhammer",
+      "name": "Total War: WARHAMMER",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Role-playing (RPG)",
+        "Strategy",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/total-war-warhammer.webp",
+      "backgroundUrl": "./backgrounds/total-war-warhammer.webp"
+    },
+    {
+      "id": "total-war-warhammer-iii",
+      "name": "Total War: WARHAMMER III",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/total-war-warhammer-iii.webp",
+      "backgroundUrl": "./backgrounds/total-war-warhammer-iii.webp"
+    },
+    {
+      "id": "tropico-4",
+      "name": "Tropico 4",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2011,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Simulator",
+        "Strategy"
+      ],
+      "coverUrl": "./covers/tropico-4.webp",
+      "backgroundUrl": "./backgrounds/tropico-4.webp"
+    },
+    {
+      "id": "turnip-boy-commits-tax-evasion",
+      "name": "Turnip Boy Commits Tax Evasion",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2021,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/turnip-boy-commits-tax-evasion.webp",
+      "backgroundUrl": "./backgrounds/turnip-boy-commits-tax-evasion.webp"
+    },
+    {
+      "id": "vampire-survivors",
+      "name": "Vampire Survivors",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Arcade",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/vampire-survivors.webp",
+      "backgroundUrl": "./backgrounds/vampire-survivors.webp"
+    },
+    {
+      "id": "vampyr",
+      "name": "Vampyr",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/vampyr.webp",
+      "backgroundUrl": "./backgrounds/vampyr.webp"
+    },
+    {
+      "id": "the-vanishing-of-ethan-carter",
+      "name": "The Vanishing of Ethan Carter",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.9,
+      "completionStatus": "Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/the-vanishing-of-ethan-carter.webp",
+      "backgroundUrl": "./backgrounds/the-vanishing-of-ethan-carter.webp"
+    },
+    {
+      "id": "the-vanishing-of-ethan-carter-redux",
+      "name": "The Vanishing of Ethan Carter Redux",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "coverUrl": "./covers/the-vanishing-of-ethan-carter-redux.webp",
+      "backgroundUrl": "./backgrounds/the-vanishing-of-ethan-carter-redux.webp"
+    },
+    {
+      "id": "warhammer-40-000-mechanicus-standard-edition",
+      "name": "Warhammer 40,000: Mechanicus - Standard Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "warhammer-vermintide-2",
+      "name": "Warhammer: Vermintide 2",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2018,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/warhammer-vermintide-2.webp",
+      "backgroundUrl": "./backgrounds/warhammer-vermintide-2.webp"
+    },
+    {
+      "id": "we-were-here-together",
+      "name": "We Were Here Together",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Puzzle"
+      ],
+      "coverUrl": "./covers/we-were-here-together.webp",
+      "backgroundUrl": "./backgrounds/we-were-here-together.webp"
+    },
+    {
+      "id": "while-true-learn",
+      "name": "while True: learn()",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Indie",
+        "Puzzle",
+        "Simulator"
+      ],
+      "coverUrl": "./covers/while-true-learn.webp",
+      "backgroundUrl": "./backgrounds/while-true-learn.webp"
+    },
+    {
+      "id": "wild-card-football",
+      "name": "Wild Card Football",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2023,
+      "genres": [
+        "Arcade",
+        "Simulator",
+        "Sport"
+      ],
+      "coverUrl": "./covers/wild-card-football.webp",
+      "backgroundUrl": "./backgrounds/wild-card-football.webp"
+    },
+    {
+      "id": "wildcat-gun-machine",
+      "name": "Wildcat Gun Machine",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2022,
+      "genres": [
+        "Arcade",
+        "Indie",
+        "Real Time Strategy (RTS)",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/wildcat-gun-machine.webp",
+      "backgroundUrl": "./backgrounds/wildcat-gun-machine.webp"
+    },
+    {
+      "id": "windbound",
+      "name": "Windbound",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
+      ],
+      "coverUrl": "./covers/windbound.webp",
+      "backgroundUrl": "./backgrounds/windbound.webp"
+    },
+    {
+      "id": "wolfenstein-the-new-order",
+      "name": "Wolfenstein: The New Order",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2014,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Shooter"
+      ],
+      "coverUrl": "./covers/wolfenstein-the-new-order.webp",
+      "backgroundUrl": "./backgrounds/wolfenstein-the-new-order.webp"
+    },
+    {
+      "id": "wonder-boy-the-dragons-trap",
+      "name": "Wonder Boy The Dragons Trap",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "world-of-warships",
+      "name": "World of Warships",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2015,
+      "genres": [
+        "Real Time Strategy (RTS)",
+        "Shooter",
+        "Simulator",
+        "Tactical"
+      ],
+      "coverUrl": "./covers/world-of-warships.webp",
+      "backgroundUrl": "./backgrounds/world-of-warships.webp"
+    },
+    {
+      "id": "xcom-2",
+      "name": "XCOM 2",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2016,
+      "genres": [
+        "Role-playing (RPG)",
+        "Simulator",
+        "Strategy",
+        "Tactical",
+        "Turn-based strategy (TBS)"
+      ],
+      "coverUrl": "./covers/xcom-2.webp",
+      "backgroundUrl": "./backgrounds/xcom-2.webp"
+    },
+    {
+      "id": "yooka-laylee-and-the-impossible-lair",
+      "name": "Yooka-Laylee and the Impossible Lair",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2019,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Platform"
+      ],
+      "coverUrl": "./covers/yooka-laylee-and-the-impossible-lair.webp",
+      "backgroundUrl": "./backgrounds/yooka-laylee-and-the-impossible-lair.webp"
+    },
+    {
+      "id": "redacted",
+      "name": "[REDACTED]",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": null,
+      "genres": [],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    }
+  ]
+}

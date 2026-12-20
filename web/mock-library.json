@@ -1,0 +1,101 @@
+{
+  "updatedAt": "2026-12-08T09:30:00.000Z",
+  "games": [
+    {
+      "id": "hollow-knight",
+      "name": "Hollow Knight",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 42.5,
+      "completionStatus": "Completed",
+      "releaseYear": 2017,
+      "genres": ["Metroidvania", "Action", "Indie"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Hollow+Knight",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Hollow+Knight"
+    },
+    {
+      "id": "hades",
+      "name": "Hades",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 63.2,
+      "completionStatus": "Beaten",
+      "releaseYear": 2020,
+      "genres": ["Roguelike", "Action", "Indie"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Hades",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Hades"
+    },
+    {
+      "id": "disco-elysium",
+      "name": "Disco Elysium",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 28.0,
+      "completionStatus": "Playing",
+      "releaseYear": 2019,
+      "genres": ["RPG", "Mystery", "Narrative"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Disco+Elysium",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Disco+Elysium"
+    },
+    {
+      "id": "persona-5-royal",
+      "name": "Persona 5 Royal",
+      "platform": "PlayStation 5",
+      "source": "PlayStation Store",
+      "playtimeHours": 112.4,
+      "completionStatus": "Beaten",
+      "releaseYear": 2020,
+      "genres": ["JRPG", "Turn-Based", "Story Rich"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Persona+5+Royal",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Persona+5+Royal"
+    },
+    {
+      "id": "shadow-of-the-colossus",
+      "name": "Shadow of the Colossus",
+      "platform": "PlayStation 2",
+      "source": "Emulator",
+      "playtimeHours": 12.4,
+      "completionStatus": "Completed",
+      "releaseYear": 2005,
+      "genres": ["Action-Adventure", "Puzzle", "Atmospheric"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Shadow+of+the+Colossus",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Shadow+of+the+Colossus"
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste",
+      "platform": "PC (Windows)",
+      "source": "Steam",
+      "playtimeHours": 19.8,
+      "completionStatus": "Completed",
+      "releaseYear": 2018,
+      "genres": ["Platformer", "Precision", "Indie"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Celeste",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Celeste"
+    },
+    {
+      "id": "cyberpunk-2077",
+      "name": "Cyberpunk 2077",
+      "platform": "PC (Windows)",
+      "source": "GOG",
+      "playtimeHours": 88.6,
+      "completionStatus": "Abandoned",
+      "releaseYear": 2020,
+      "genres": ["RPG", "Open World", "Shooter"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Cyberpunk+2077",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Cyberpunk+2077"
+    },
+    {
+      "id": "zelda-tears-of-the-kingdom",
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "platform": "Nintendo Switch",
+      "source": "Nintendo eShop",
+      "playtimeHours": 96.3,
+      "completionStatus": "Playing",
+      "releaseYear": 2023,
+      "genres": ["Action-Adventure", "Open World", "Sandbox"],
+      "coverUrl": "https://placehold.co/300x450/1e293b/94a3b8?text=Tears+of+the+Kingdom",
+      "backgroundUrl": "https://placehold.co/1280x720/0f172a/475569?text=Tears+of+the+Kingdom"
+    }
+  ]
+}

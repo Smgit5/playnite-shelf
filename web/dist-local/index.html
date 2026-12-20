@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shelf — Playnite Library</title>
+
+  <!-- Tailwind CSS via CDN (no build step) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* --- Small, dependency-free flourishes ---------------------------- */
+    html { color-scheme: dark; }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #020617; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; border: 2px solid #020617; }
+    ::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+    @keyframes fade-in { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes rise-in {
+      from { opacity: 0; transform: translateY(18px) scale(.985) }
+      to   { opacity: 1; transform: translateY(0) scale(1) }
+    }
+    .animate-fade-in { animation: fade-in .18s ease-out both }
+    .animate-rise-in { animation: rise-in .26s cubic-bezier(.22,.61,.36,1) both }
+
+    /* Staggered grid entrance */
+    .game-card { animation: rise-in .32s cubic-bezier(.22,.61,.36,1) both }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-fade-in, .animate-rise-in, .game-card { animation: none }
+      * { transition-duration: .01ms !important }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-slate-950 font-sans text-slate-100 antialiased selection:bg-indigo-500/40">
+
+  <!-- ==================================================================
+       HEADER — brand, sync time and library stats
+       ================================================================== -->
+  <header class="sticky top-0 z-30 border-b border-white/5 bg-slate-950/80 backdrop-blur-xl">
+    <div class="mx-auto max-w-7xl px-4 py-5 sm:px-6 lg:px-8">
+
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="grid h-11 w-11 place-items-center rounded-xl bg-gradient-to-br from-indigo-500 to-fuchsia-600 shadow-lg shadow-indigo-900/40">
+            <svg viewBox="0 0 24 24" fill="none" class="h-6 w-6 text-white" aria-hidden="true">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"
+                    stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+              <path d="M8 7.5h7M8 11h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-xl font-semibold tracking-tight text-white sm:text-2xl">Shelf</h1>
+            <p class="text-xs text-slate-400">
+              Playnite library
+              <span id="updated-at" class="text-slate-500"></span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <dl id="stats" class="grid w-full grid-cols-3 gap-2 sm:w-auto sm:flex sm:gap-3">
+          <!-- Rendered by JS -->
+        </dl>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================================================================
+       MAIN — filters + cover grid
+       ================================================================== -->
+  <main class="mx-auto max-w-7xl px-4 pb-20 pt-6 sm:px-6 lg:px-8">
+
+    <!-- Toolbar -->
+    <section aria-label="Library filters"
+             class="mb-6 flex flex-col gap-3 rounded-2xl border border-white/5 bg-slate-900/40 p-3 sm:p-4 lg:flex-row lg:items-center">
+
+      <!-- Search -->
+      <label class="relative w-full lg:flex-1">
+        <span class="sr-only">Search games</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"
+             class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500">
+          <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8" />
+          <path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <input id="search" type="search" placeholder="Search by title, genre or platform…"
+               autocomplete="off"
+               class="w-full rounded-xl border border-white/10 bg-slate-950/70 py-2.5 pl-10 pr-3 text-sm text-slate-100
+                      placeholder:text-slate-500 focus:border-indigo-500/60 focus:outline-none focus:ring-2 focus:ring-indigo-500/25" />
+      </label>
+
+      <!-- Dropdown filters -->
+      <div class="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:w-auto">
+        <label class="flex flex-col gap-1 sm:gap-0">
+          <span class="sr-only">Filter by source</span>
+          <select id="filter-source"
+                  class="w-full cursor-pointer rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2.5 text-sm text-slate-200
+                         focus:border-indigo-500/60 focus:outline-none focus:ring-2 focus:ring-indigo-500/25"></select>
+        </label>
+
+        <label class="flex flex-col gap-1 sm:gap-0">
+          <span class="sr-only">Filter by completion status</span>
+          <select id="filter-status"
+                  class="w-full cursor-pointer rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2.5 text-sm text-slate-200
+                         focus:border-indigo-500/60 focus:outline-none focus:ring-2 focus:ring-indigo-500/25"></select>
+        </label>
+
+        <label class="flex flex-col gap-1 sm:gap-0">
+          <span class="sr-only">Sort games</span>
+          <select id="sort-by"
+                  class="w-full cursor-pointer rounded-xl border border-white/10 bg-slate-950/70 px-3 py-2.5 text-sm text-slate-200
+                         focus:border-indigo-500/60 focus:outline-none focus:ring-2 focus:ring-indigo-500/25">
+            <option value="name">Sort: Name (A–Z)</option>
+            <option value="playtime">Sort: Playtime (most first)</option>
+            <option value="releaseYear">Sort: Release year (newest)</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <!-- Result meta -->
+    <div class="mb-3 flex items-baseline justify-between gap-4 px-1">
+      <p id="result-count" class="text-xs font-medium uppercase tracking-wider text-slate-500"></p>
+      <button id="reset-filters" type="button"
+              class="hidden text-xs font-medium text-indigo-400 hover:text-indigo-300 focus:outline-none focus-visible:underline">
+        Reset filters
+      </button>
+    </div>
+
+    <!-- Cover grid (3:4 posters) -->
+    <section id="grid"
+             class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6"
+             aria-label="Game library"></section>
+
+    <!-- Empty / error states -->
+    <div id="empty-state" class="hidden py-24 text-center">
+      <p class="text-sm font-medium text-slate-300">No games match your filters</p>
+      <p class="mt-1 text-xs text-slate-500">Try a different search term or reset the dropdowns.</p>
+    </div>
+
+    <div id="error-state" class="hidden rounded-2xl border border-amber-500/20 bg-amber-500/5 p-6 text-center">
+      <p class="text-sm font-semibold text-amber-200">Could not load the library JSON</p>
+      <p class="mx-auto mt-2 max-w-md text-xs leading-relaxed text-amber-200/70">
+        Browsers block <code>fetch()</code> on <code>file://</code> URLs. Serve this folder over HTTP, e.g.
+        <code class="rounded bg-black/30 px-1.5 py-0.5">npx serve web</code> or
+        <code class="rounded bg-black/30 px-1.5 py-0.5">python -m http.server</code>.
+      </p>
+    </div>
+  </main>
+
+  <!-- ==================================================================
+       DETAIL VIEW — modal with dimmed hero banner
+       ================================================================== -->
+  <div id="detail" class="fixed inset-0 z-50 hidden items-center justify-center sm:p-6" role="presentation">
+    <!-- Backdrop -->
+    <div data-close-backdrop class="absolute inset-0 bg-slate-950/85 backdrop-blur-sm animate-fade-in"></div>
+
+    <!-- Panel -->
+    <div role="dialog" aria-modal="true" aria-labelledby="detail-title"
+         class="animate-rise-in relative flex h-full w-full max-w-3xl flex-col overflow-hidden border-white/10 bg-slate-900
+                shadow-2xl shadow-black/70 sm:h-auto sm:max-h-full sm:rounded-2xl sm:border">
+
+      <button id="detail-close" type="button" aria-label="Close details"
+              class="absolute right-3 top-3 z-20 grid h-9 w-9 place-items-center rounded-full bg-slate-950/70 text-slate-300
+                     ring-1 ring-white/10 backdrop-blur transition hover:bg-slate-950 hover:text-white
+                     focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
+        <svg viewBox="0 0 24 24" fill="none" class="h-4 w-4" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div id="detail-body" class="overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- ==================================================================
+       APP LOGIC
+       ================================================================== -->
+  <script>
+  (() => {
+    'use strict';
+
+    /* ---------- State ---------------------------------------------------- */
+    const state = {
+      games: [],          // full library from mock-library.json
+      updatedAt: null,
+      search: '',
+      source: 'all',
+      status: 'all',
+      sort: 'name',
+      lastFocused: null,  // element to restore focus to when the modal closes
+    };
+
+    /* ---------- DOM refs -------------------------------------------------- */
+    const $ = (sel) => document.querySelector(sel);
+    const el = {
+      stats: $('#stats'),
+      updatedAt: $('#updated-at'),
+      search: $('#search'),
+      source: $('#filter-source'),
+      status: $('#filter-status'),
+      sort: $('#sort-by'),
+      grid: $('#grid'),
+      resultCount: $('#result-count'),
+      reset: $('#reset-filters'),
+      empty: $('#empty-state'),
+      error: $('#error-state'),
+      detail: $('#detail'),
+      detailBody: $('#detail-body'),
+      detailClose: $('#detail-close'),
+    };
+
+    /* ---------- Helpers --------------------------------------------------- */
+
+    /** Escape user/data text before it touches innerHTML. */
+    const esc = (value = '') =>
+      String(value).replace(/[&<>"']/g, (ch) => (
+        { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+      ));
+
+    /** "42.5h" / "112h" / "—" for unplayed titles. */
+    const formatHours = (hours) => {
+      if (!Number.isFinite(hours) || hours <= 0) return '—';
+      const rounded = Math.round(hours * 10) / 10;
+      return `${Number.isInteger(rounded) ? rounded : rounded.toFixed(1)}h`;
+    };
+
+    /** Accent colours per completion status. */
+    const STATUS_STYLES = {
+      'Completed':   'bg-emerald-500/15 text-emerald-300 ring-emerald-500/25',
+      'Beaten':      'bg-teal-500/15 text-teal-300 ring-teal-500/25',
+      'Playing':     'bg-indigo-500/15 text-indigo-300 ring-indigo-500/25',
+      'Not Played':  'bg-slate-500/15 text-slate-300 ring-slate-400/25',
+      'Abandoned':   'bg-rose-500/15 text-rose-300 ring-rose-500/25',
+    };
+    const statusClass = (status) =>
+      STATUS_STYLES[status] || 'bg-slate-500/15 text-slate-300 ring-slate-400/25';
+
+    /** Small pill used on cards and in the detail view. */
+    const pill = (text, extra = '') =>
+      `<span class="inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase
+                    tracking-wide ring-1 ${extra}">${esc(text)}</span>`;
+
+    /* ---------- Data loading ---------------------------------------------- */
+
+    // Built library first (next to this page), then a nested build folder, then the bundled mock.
+    const LIBRARY_SOURCES = ['./library.json', 'dist-local/library.json', 'mock-library.json'];
+
+    /** "—" for values the export did not fill in. */
+    const orDash = (value) =>
+      (value === null || value === undefined || value === '') ? '—' : value;
+
+    /** First letter of a title, shown when a game has no cover art. */
+    const initialOf = (game) => (String(game.name || '?').trim()[0] || '?').toUpperCase();
+
+    /** Resolve cover/background paths relative to the JSON file's own folder. */
+    const resolveAsset = (value, baseUrl) => {
+      if (!value) return '';
+      try { return new URL(value, baseUrl).href; } catch { return String(value); }
+    };
+
+    async function fetchFirstLibrary() {
+      let lastError;
+      for (const source of LIBRARY_SOURCES) {
+        try {
+          const response = await fetch(source, { cache: 'no-store' });
+          if (!response.ok) throw new Error(`${source}: HTTP ${response.status}`);
+          const data = await response.json();
+          const baseUrl = new URL(source, window.location.href).href;
+          return { data, baseUrl };
+        } catch (error) {
+          lastError = error;
+        }
+      }
+      throw lastError || new Error('No library source found');
+    }
+
+    async function loadLibrary() {
+      const { data, baseUrl } = await fetchFirstLibrary();
+
+      // Image paths like "./covers/x.webp" are relative to the JSON file.
+      state.games = (Array.isArray(data.games) ? data.games : []).map((game) => ({
+        ...game,
+        coverUrl: resolveAsset(game.coverUrl, baseUrl),
+        backgroundUrl: resolveAsset(game.backgroundUrl, baseUrl),
+      }));
+      state.updatedAt = data.updatedAt || null;
+
+      // Fill the dropdowns from the data itself so no option can go stale.
+      fillSelect(el.source, 'All sources', uniqueSorted(state.games.map((g) => g.source)));
+      fillSelect(el.status, 'All statuses', uniqueSorted(state.games.map((g) => g.completionStatus)));
+
+      renderStats();
+      render();
+    }
+
+    const uniqueSorted = (values) => [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b));
+
+    function fillSelect(select, allLabel, values) {
+      select.innerHTML = [
+        `<option value="all">${esc(allLabel)}</option>`,
+        ...values.map((v) => `<option value="${esc(v)}">${esc(v)}</option>`),
+      ].join('');
+    }
+
+    /* ---------- Filtering & sorting --------------------------------------- */
+
+    function visibleGames() {
+      const term = state.search.trim().toLowerCase();
+
+      const filtered = state.games.filter((game) => {
+        if (state.source !== 'all' && game.source !== state.source) return false;
+        if (state.status !== 'all' && game.completionStatus !== state.status) return false;
+        if (!term) return true;
+
+        // Search across the fields a player would actually type.
+        const haystack = [game.name, game.platform, game.source, ...(game.genres || [])]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(term);
+      });
+
+      const sorters = {
+        name: (a, b) => a.name.localeCompare(b.name),
+        playtime: (a, b) => (b.playtimeHours || 0) - (a.playtimeHours || 0),
+        releaseYear: (a, b) => (b.releaseYear || 0) - (a.releaseYear || 0),
+      };
+      return filtered.sort(sorters[state.sort] || sorters.name);
+    }
+
+    /* ---------- Rendering -------------------------------------------------- */
+
+    function renderStats() {
+      const games = state.games;
+      const totalHours = games.reduce((sum, g) => sum + (Number(g.playtimeHours) || 0), 0);
+      const completed = games.filter((g) => g.completionStatus === 'Completed').length;
+
+      const tiles = [
+        { label: 'Games', value: games.length },
+        { label: 'Hours played', value: Math.round(totalHours).toLocaleString() },
+        { label: 'Completed', value: completed },
+      ];
+
+      el.stats.innerHTML = tiles.map(({ label, value }) => `
+        <div class="rounded-xl border border-white/5 bg-white/[0.03] px-3 py-2 sm:min-w-[7.5rem] sm:px-4 sm:py-2.5">
+          <dt class="text-[10px] font-medium uppercase tracking-wider text-slate-500">${esc(label)}</dt>
+          <dd class="text-lg font-semibold leading-tight text-white sm:text-xl">${esc(value)}</dd>
+        </div>
+      `).join('');
+
+      if (state.updatedAt) {
+        const date = new Date(state.updatedAt);
+        if (!Number.isNaN(date.getTime())) {
+          el.updatedAt.textContent = `· synced ${date.toLocaleDateString(undefined, {
+            day: 'numeric', month: 'short', year: 'numeric',
+          })}`;
+        }
+      }
+    }
+
+    function render() {
+      const games = visibleGames();
+
+      // Result counter + "reset filters" affordance
+      const filtered = state.search.trim() || state.source !== 'all' || state.status !== 'all';
+      el.resultCount.textContent = filtered
+        ? `${games.length} of ${state.games.length} games`
+        : `${state.games.length} games in library`;
+      el.reset.classList.toggle('hidden', !filtered);
+
+      // Empty vs grid
+      el.empty.classList.toggle('hidden', games.length > 0);
+      el.grid.classList.toggle('hidden', games.length === 0);
+
+      el.grid.innerHTML = games.map((game, index) => cardHTML(game, index)).join('');
+    }
+
+    function cardHTML(game, index) {
+      // Only the first row or two gets an entrance animation delay.
+      const delay = Math.min(index, 11) * 30;
+
+      return `
+        <button type="button" data-game-id="${esc(game.id)}"
+                style="animation-delay:${delay}ms"
+                aria-label="${esc(game.name)} — ${esc(game.platform)}"
+                class="game-card group relative overflow-hidden rounded-xl bg-slate-900 text-left ring-1 ring-white/10
+                       transition duration-300 hover:-translate-y-1 hover:ring-white/25 hover:shadow-2xl hover:shadow-black/70
+                       focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400">
+
+          <!-- Cover art, 3:4 poster -->
+          <div class="aspect-[3/4] overflow-hidden bg-slate-800">
+            ${game.coverUrl
+              ? `<img src="${esc(game.coverUrl)}" alt="${esc(game.name)} cover art" loading="lazy"
+                 onerror="this.remove()"
+                 class="h-full w-full object-cover transition duration-500 ease-out
+                        group-hover:scale-110 group-hover:brightness-105" />`
+              : `<div class="grid h-full w-full place-items-center bg-gradient-to-br from-slate-800 to-slate-900">
+                   <span class="text-4xl font-bold text-slate-600">${esc(initialOf(game))}</span>
+                 </div>`}
+          </div>
+
+          <!-- Playtime badge -->
+          <div class="absolute right-2 top-2 rounded-full bg-slate-950/80 px-2 py-0.5 text-[10px] font-semibold
+                      text-slate-200 shadow-sm backdrop-blur">
+            ${esc(formatHours(game.playtimeHours))}
+          </div>
+
+          <!-- Bottom overlay: title + platform/source pills -->
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t
+                      from-slate-950 via-slate-950/85 to-transparent p-2.5 pt-12">
+            <p class="truncate text-[13px] font-semibold leading-snug text-white">${esc(game.name)}</p>
+            <div class="mt-1.5 flex flex-wrap gap-1">
+              ${pill(game.platform, 'bg-slate-800/80 text-slate-300 ring-white/10')}
+              ${pill(game.source, 'bg-indigo-500/15 text-indigo-300 ring-indigo-500/25')}
+            </div>
+          </div>
+        </button>
+      `;
+    }
+
+    /* ---------- Detail view ------------------------------------------------ */
+
+    function openDetail(game, trigger) {
+      state.lastFocused = trigger || null;
+
+      el.detailBody.innerHTML = `
+        <!-- Dimmed hero banner from backgroundUrl -->
+        <div class="relative h-44 overflow-hidden bg-slate-800 sm:h-56">
+          ${game.backgroundUrl ? `<img src="${esc(game.backgroundUrl)}" alt="" aria-hidden="true"
+               onerror="this.remove()"
+               class="absolute inset-0 h-full w-full object-cover opacity-30" />` : ''}
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/70 to-slate-900/20"></div>
+        </div>
+
+        <div class="relative -mt-20 px-5 pb-6 sm:-mt-24 sm:px-7 sm:pb-8">
+          <div class="flex flex-col gap-5 sm:flex-row sm:items-end">
+            <!-- Cover art -->
+            ${game.coverUrl
+              ? `<img src="${esc(game.coverUrl)}" alt="${esc(game.name)} cover art" onerror="this.remove()"
+                 class="h-40 w-[7.5rem] shrink-0 rounded-lg object-cover shadow-xl shadow-black/60 ring-1 ring-white/15 sm:h-52 sm:w-40" />`
+              : `<div class="grid h-40 w-[7.5rem] shrink-0 place-items-center rounded-lg bg-gradient-to-br from-slate-800 to-slate-900 shadow-xl shadow-black/60 ring-1 ring-white/15 sm:h-52 sm:w-40">
+                   <span class="text-4xl font-bold text-slate-600">${esc(initialOf(game))}</span>
+                 </div>`}
+
+            <!-- Headline block -->
+            <div class="min-w-0 flex-1 pb-1">
+              <div class="mb-2 flex flex-wrap items-center gap-1.5">
+                ${pill(game.completionStatus, statusClass(game.completionStatus))}
+                ${pill(game.source, 'bg-indigo-500/15 text-indigo-300 ring-indigo-500/25')}
+              </div>
+              <h2 id="detail-title" class="text-xl font-semibold leading-tight text-white sm:text-2xl">
+                ${esc(game.name)}
+              </h2>
+              <p class="mt-1 text-sm text-slate-400">
+                ${esc(orDash(game.platform))} · ${esc(orDash(game.releaseYear))}
+              </p>
+            </div>
+          </div>
+
+          <!-- Key facts -->
+          <dl class="mt-6 grid grid-cols-3 gap-2.5 sm:gap-3">
+            ${[
+              { label: 'Playtime', value: formatHours(game.playtimeHours) },
+              { label: 'Status', value: game.completionStatus },
+              { label: 'Released', value: orDash(game.releaseYear) },
+            ].map((fact) => `
+              <div class="rounded-xl border border-white/5 bg-white/[0.03] px-3 py-2.5">
+                <dt class="text-[10px] font-medium uppercase tracking-wider text-slate-500">${esc(fact.label)}</dt>
+                <dd class="mt-0.5 truncate text-sm font-semibold text-slate-100">${esc(fact.value)}</dd>
+              </div>
+            `).join('')}
+          </dl>
+
+          <!-- Genres -->
+          <div class="mt-6">
+            <h3 class="text-[10px] font-medium uppercase tracking-wider text-slate-500">Genres</h3>
+            <ul class="mt-2 flex flex-wrap gap-1.5">
+              ${(game.genres || []).map((genre) => `
+                <li class="rounded-full bg-slate-800/80 px-2.5 py-1 text-xs font-medium text-slate-300 ring-1 ring-white/10">
+                  ${esc(genre)}
+                </li>
+              `).join('') || '<li class="text-xs text-slate-500">No genres recorded</li>'}
+            </ul>
+          </div>
+
+          <!-- Library meta -->
+          <p class="mt-6 border-t border-white/5 pt-4 text-[11px] text-slate-500">
+            Library ID: <span class="font-mono text-slate-400">${esc(game.id)}</span>
+          </p>
+        </div>
+      `;
+
+      el.detail.classList.replace('hidden', 'flex');
+      el.detail.classList.add('animate-fade-in');
+      document.body.classList.add('overflow-hidden');
+
+      // Move focus into the dialog, and remember where it came from.
+      el.detailClose.focus({ preventScroll: true });
+      el.detailBody.scrollTop = 0;
+
+      document.addEventListener('keydown', onDetailKeydown);
+    }
+
+    function closeDetail() {
+      el.detail.classList.add('hidden');
+      el.detail.classList.remove('flex', 'animate-fade-in');
+      document.body.classList.remove('overflow-hidden');
+      document.removeEventListener('keydown', onDetailKeydown);
+
+      if (state.lastFocused) {
+        state.lastFocused.focus({ preventScroll: true });
+        state.lastFocused = null;
+      }
+    }
+
+    function onDetailKeydown(event) {
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        closeDetail();
+      }
+    }
+
+    /* ---------- Events ----------------------------------------------------- */
+
+    // Debounced search keeps typing smooth on large libraries.
+    let searchTimer;
+    el.search.addEventListener('input', (event) => {
+      clearTimeout(searchTimer);
+      const value = event.target.value;
+      searchTimer = setTimeout(() => {
+        state.search = value;
+        render();
+      }, 120);
+    });
+
+    el.source.addEventListener('change', (e) => { state.source = e.target.value; render(); });
+    el.status.addEventListener('change', (e) => { state.status = e.target.value; render(); });
+    el.sort.addEventListener('change', (e) => { state.sort = e.target.value; render(); });
+
+    el.reset.addEventListener('click', () => {
+      state.search = '';
+      state.source = 'all';
+      state.status = 'all';
+      el.search.value = '';
+      el.source.value = 'all';
+      el.status.value = 'all';
+      render();
+      el.search.focus();
+    });
+
+    // One delegated click handler for every card.
+    el.grid.addEventListener('click', (event) => {
+      const card = event.target.closest('[data-game-id]');
+      if (!card) return;
+      const game = state.games.find((g) => g.id === card.dataset.gameId);
+      if (game) openDetail(game, card);
+    });
+
+    el.detailClose.addEventListener('click', closeDetail);
+    el.detail.querySelector('[data-close-backdrop]').addEventListener('click', closeDetail);
+
+    /* ---------- Boot -------------------------------------------------------- */
+
+    loadLibrary().catch((error) => {
+      console.error('Failed to load library:', error);
+      el.error.classList.remove('hidden');
+      el.grid.classList.add('hidden');
+      el.resultCount.textContent = 'Library unavailable';
+    });
+  })();
+  </script>
+</body>
+</html>
