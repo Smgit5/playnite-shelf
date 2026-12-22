@@ -3,6 +3,9 @@ name: Deploy Playnite Shelf to GitHub Pages
 on:
   push:
     branches: ["main"]
+    paths:
+      - "web/dist-local/**"
+      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
