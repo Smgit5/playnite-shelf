@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:51:09Z",
+  "updatedAt": "2026-12-24T19:53:06Z",
   "games": [
     {
       "id": "20-minutes-till-dawn",
@@ -68,21 +68,6 @@
         "Indie",
         "Music",
         "Platform"
-      ],
-      "coverUrl": "",
-      "backgroundUrl": ""
-    },
-    {
-      "id": "alan-wake",
-      "name": "Alan Wake",
-      "platform": "PC (Windows)",
-      "source": "GOG",
-      "playtimeHours": 0.0,
-      "completionStatus": "Not Played",
-      "releaseYear": 2010,
-      "genres": [
-        "Adventure",
-        "Shooter"
       ],
       "coverUrl": "",
       "backgroundUrl": ""
@@ -3396,6 +3381,22 @@
       "genres": [
         "Adventure",
         "Indie"
+      ],
+      "coverUrl": "",
+      "backgroundUrl": ""
+    },
+    {
+      "id": "sea-of-stars-sunset-edition",
+      "name": "Sea of Stars: Sunset Edition",
+      "platform": "PC (Windows)",
+      "source": "Epic",
+      "playtimeHours": 0.0,
+      "completionStatus": "Not Played",
+      "releaseYear": 2026,
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Role-playing (RPG)"
       ],
       "coverUrl": "",
       "backgroundUrl": ""
