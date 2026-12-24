@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:53:06Z",
+  "updatedAt": "2026-12-24T20:11:04Z",
   "games": [
     {
       "id": "20-minutes-till-dawn",
@@ -17,8 +17,8 @@
         "Shooter",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/20-minutes-till-dawn.webp",
+      "backgroundUrl": "./backgrounds/20-minutes-till-dawn.webp"
     },
     {
       "id": "2064-read-only-memories",
@@ -35,8 +35,8 @@
         "Role-playing (RPG)",
         "Visual Novel"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/2064-read-only-memories.webp",
+      "backgroundUrl": "./backgrounds/2064-read-only-memories.webp"
     },
     {
       "id": "911-operator",
@@ -51,8 +51,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/911-operator.webp",
+      "backgroundUrl": "./backgrounds/911-operator.webp"
     },
     {
       "id": "aerial-knight-s-never-yield",
@@ -69,8 +69,8 @@
         "Music",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/aerial-knight-s-never-yield.webp",
+      "backgroundUrl": "./backgrounds/aerial-knight-s-never-yield.webp"
     },
     {
       "id": "amnesia-a-machine-for-pigs",
@@ -85,8 +85,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/amnesia-a-machine-for-pigs.webp",
+      "backgroundUrl": "./backgrounds/amnesia-a-machine-for-pigs.webp"
     },
     {
       "id": "amnesia-rebirth",
@@ -101,8 +101,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/amnesia-rebirth.webp",
+      "backgroundUrl": "./backgrounds/amnesia-rebirth.webp"
     },
     {
       "id": "amnesia-the-bunker",
@@ -118,8 +118,8 @@
         "Puzzle",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/amnesia-the-bunker.webp",
+      "backgroundUrl": "./backgrounds/amnesia-the-bunker.webp"
     },
     {
       "id": "among-the-sleep-enhanced-edition",
@@ -149,8 +149,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ancient-enemy.webp",
+      "backgroundUrl": "./backgrounds/ancient-enemy.webp"
     },
     {
       "id": "arcade-paradise",
@@ -168,8 +168,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/arcade-paradise.webp",
+      "backgroundUrl": "./backgrounds/arcade-paradise.webp"
     },
     {
       "id": "ark-survival-evolved",
@@ -186,8 +186,8 @@
         "Shooter",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ark-survival-evolved.webp",
+      "backgroundUrl": "./backgrounds/ark-survival-evolved.webp"
     },
     {
       "id": "ark-survival-of-the-fittest",
@@ -204,8 +204,8 @@
         "Shooter",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ark-survival-of-the-fittest.webp",
+      "backgroundUrl": "./backgrounds/ark-survival-of-the-fittest.webp"
     },
     {
       "id": "art-of-rally",
@@ -222,8 +222,8 @@
         "Simulator",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/art-of-rally.webp",
+      "backgroundUrl": "./backgrounds/art-of-rally.webp"
     },
     {
       "id": "art-of-rally-wallpaper",
@@ -250,8 +250,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-beast-inside.webp",
+      "backgroundUrl": "./backgrounds/the-beast-inside.webp"
     },
     {
       "id": "beholder",
@@ -268,8 +268,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/beholder.webp",
+      "backgroundUrl": "./backgrounds/beholder.webp"
     },
     {
       "id": "beholder-2",
@@ -285,8 +285,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/beholder-2.webp",
+      "backgroundUrl": "./backgrounds/beholder-2.webp"
     },
     {
       "id": "bendy-and-the-ink-machine",
@@ -301,8 +301,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bendy-and-the-ink-machine.webp",
+      "backgroundUrl": "./backgrounds/bendy-and-the-ink-machine.webp"
     },
     {
       "id": "bioshock-2-remastered",
@@ -316,8 +316,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bioshock-2-remastered.webp",
+      "backgroundUrl": "./backgrounds/bioshock-2-remastered.webp"
     },
     {
       "id": "bioshock-infinite-complete-edition",
@@ -331,8 +331,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bioshock-infinite-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/bioshock-infinite-complete-edition.webp"
     },
     {
       "id": "bioshock-remastered",
@@ -347,8 +347,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bioshock-remastered.webp",
+      "backgroundUrl": "./backgrounds/bioshock-remastered.webp"
     },
     {
       "id": "black-widow-recharged",
@@ -362,8 +362,8 @@
         "Arcade",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/black-widow-recharged.webp",
+      "backgroundUrl": "./backgrounds/black-widow-recharged.webp"
     },
     {
       "id": "blood-west",
@@ -377,8 +377,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/blood-west.webp",
+      "backgroundUrl": "./backgrounds/blood-west.webp"
     },
     {
       "id": "bloons-td-6",
@@ -392,8 +392,8 @@
         "Strategy",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bloons-td-6.webp",
+      "backgroundUrl": "./backgrounds/bloons-td-6.webp"
     },
     {
       "id": "bomber-crew",
@@ -408,8 +408,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/bomber-crew.webp",
+      "backgroundUrl": "./backgrounds/bomber-crew.webp"
     },
     {
       "id": "borderlands-2",
@@ -423,8 +423,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/borderlands-2.webp",
+      "backgroundUrl": "./backgrounds/borderlands-2.webp"
     },
     {
       "id": "borderlands-3",
@@ -438,8 +438,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/borderlands-3.webp",
+      "backgroundUrl": "./backgrounds/borderlands-3.webp"
     },
     {
       "id": "the-bridge",
@@ -457,8 +457,8 @@
         "Puzzle",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-bridge.webp",
+      "backgroundUrl": "./backgrounds/the-bridge.webp"
     },
     {
       "id": "brothers-a-tale-of-two-sons",
@@ -472,8 +472,8 @@
         "Adventure",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/brothers-a-tale-of-two-sons.webp",
+      "backgroundUrl": "./backgrounds/brothers-a-tale-of-two-sons.webp"
     },
     {
       "id": "bus-simulator-21-next-stop",
@@ -500,8 +500,8 @@
         "Arcade",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/call-of-juarez-gunslinger.webp",
+      "backgroundUrl": "./backgrounds/call-of-juarez-gunslinger.webp"
     },
     {
       "id": "call-of-the-wild-the-angler",
@@ -516,8 +516,8 @@
         "Simulator",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/call-of-the-wild-the-angler.webp",
+      "backgroundUrl": "./backgrounds/call-of-the-wild-the-angler.webp"
     },
     {
       "id": "the-callisto-protocol",
@@ -531,8 +531,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-callisto-protocol.webp",
+      "backgroundUrl": "./backgrounds/the-callisto-protocol.webp"
     },
     {
       "id": "car-mechanic-simulator-2018",
@@ -546,8 +546,8 @@
         "Racing",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/car-mechanic-simulator-2018.webp",
+      "backgroundUrl": "./backgrounds/car-mechanic-simulator-2018.webp"
     },
     {
       "id": "caravan-sandwitch",
@@ -563,8 +563,8 @@
         "Platform",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/caravan-sandwitch.webp",
+      "backgroundUrl": "./backgrounds/caravan-sandwitch.webp"
     },
     {
       "id": "cat-quest",
@@ -579,8 +579,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/cat-quest.webp",
+      "backgroundUrl": "./backgrounds/cat-quest.webp"
     },
     {
       "id": "centipede-recharged",
@@ -594,8 +594,8 @@
         "Arcade",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/centipede-recharged.webp",
+      "backgroundUrl": "./backgrounds/centipede-recharged.webp"
     },
     {
       "id": "chivalry-2",
@@ -611,8 +611,8 @@
         "Indie",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/chivalry-2.webp",
+      "backgroundUrl": "./backgrounds/chivalry-2.webp"
     },
     {
       "id": "chivalry-2-public-testing",
@@ -638,8 +638,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/cities-skylines.webp",
+      "backgroundUrl": "./backgrounds/cities-skylines.webp"
     },
     {
       "id": "city-of-brass",
@@ -654,8 +654,8 @@
         "Indie",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/city-of-brass.webp",
+      "backgroundUrl": "./backgrounds/city-of-brass.webp"
     },
     {
       "id": "city-of-gangsters",
@@ -671,8 +671,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/city-of-gangsters.webp",
+      "backgroundUrl": "./backgrounds/city-of-gangsters.webp"
     },
     {
       "id": "company-of-heroes-2",
@@ -687,8 +687,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/company-of-heroes-2.webp",
+      "backgroundUrl": "./backgrounds/company-of-heroes-2.webp"
     },
     {
       "id": "control",
@@ -702,8 +702,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/control.webp",
+      "backgroundUrl": "./backgrounds/control.webp"
     },
     {
       "id": "cook-serve-delicious-3",
@@ -719,8 +719,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/cook-serve-delicious-3.webp",
+      "backgroundUrl": "./backgrounds/cook-serve-delicious-3.webp"
     },
     {
       "id": "cursed-to-golf",
@@ -738,8 +738,8 @@
         "Puzzle",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/cursed-to-golf.webp",
+      "backgroundUrl": "./backgrounds/cursed-to-golf.webp"
     },
     {
       "id": "daemon-x-machina",
@@ -754,8 +754,8 @@
         "Hack and slash/Beat 'em up",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/daemon-x-machina.webp",
+      "backgroundUrl": "./backgrounds/daemon-x-machina.webp"
     },
     {
       "id": "dakar-desert-rally",
@@ -771,8 +771,8 @@
         "Simulator",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dakar-desert-rally.webp",
+      "backgroundUrl": "./backgrounds/dakar-desert-rally.webp"
     },
     {
       "id": "dark-deity",
@@ -791,8 +791,8 @@
         "Tactical",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dark-deity.webp",
+      "backgroundUrl": "./backgrounds/dark-deity.webp"
     },
     {
       "id": "dark-sector",
@@ -805,8 +805,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dark-sector.webp",
+      "backgroundUrl": "./backgrounds/dark-sector.webp"
     },
     {
       "id": "darkwood",
@@ -821,8 +821,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/darkwood.webp",
+      "backgroundUrl": "./backgrounds/darkwood.webp"
     },
     {
       "id": "daymare-1998",
@@ -836,8 +836,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/daymare-1998.webp",
+      "backgroundUrl": "./backgrounds/daymare-1998.webp"
     },
     {
       "id": "dead-by-daylight",
@@ -850,8 +850,8 @@
       "genres": [
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dead-by-daylight.webp",
+      "backgroundUrl": "./backgrounds/dead-by-daylight.webp"
     },
     {
       "id": "dead-island-2",
@@ -867,8 +867,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dead-island-2.webp",
+      "backgroundUrl": "./backgrounds/dead-island-2.webp"
     },
     {
       "id": "dead-island-riptide-definitive-edition",
@@ -882,8 +882,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dead-island-riptide-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/dead-island-riptide-definitive-edition.webp"
     },
     {
       "id": "dear-esther-landmark-edition",
@@ -897,8 +897,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dear-esther-landmark-edition.webp",
+      "backgroundUrl": "./backgrounds/dear-esther-landmark-edition.webp"
     },
     {
       "id": "death-stranding",
@@ -913,7 +913,7 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/death-stranding.webp",
       "backgroundUrl": ""
     },
     {
@@ -953,8 +953,8 @@
         "Platform",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/death-s-gambit-afterlife.webp",
+      "backgroundUrl": "./backgrounds/death-s-gambit-afterlife.webp"
     },
     {
       "id": "deathloop",
@@ -968,8 +968,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/deathloop.webp",
+      "backgroundUrl": "./backgrounds/deathloop.webp"
     },
     {
       "id": "deliver-at-all-costs",
@@ -985,8 +985,8 @@
         "Indie",
         "Racing"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/deliver-at-all-costs.webp",
+      "backgroundUrl": "./backgrounds/deliver-at-all-costs.webp"
     },
     {
       "id": "deliver-us-mars",
@@ -1001,8 +1001,8 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/deliver-us-mars.webp",
+      "backgroundUrl": "./backgrounds/deliver-us-mars.webp"
     },
     {
       "id": "destiny-2",
@@ -1017,8 +1017,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/destiny-2.webp",
+      "backgroundUrl": "./backgrounds/destiny-2.webp"
     },
     {
       "id": "deus-ex-mankind-divided",
@@ -1034,7 +1034,7 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/deus-ex-mankind-divided.webp",
       "backgroundUrl": ""
     },
     {
@@ -1051,8 +1051,8 @@
         "Platform",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dex.webp",
+      "backgroundUrl": "./backgrounds/dex.webp"
     },
     {
       "id": "dishonored-definitive-edition",
@@ -1066,8 +1066,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dishonored-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/dishonored-definitive-edition.webp"
     },
     {
       "id": "dishonored-death-of-the-outsider",
@@ -1082,8 +1082,8 @@
         "Puzzle",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dishonored-death-of-the-outsider.webp",
+      "backgroundUrl": "./backgrounds/dishonored-death-of-the-outsider.webp"
     },
     {
       "id": "dnf-duel",
@@ -1097,8 +1097,8 @@
         "Fighting",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dnf-duel.webp",
+      "backgroundUrl": "./backgrounds/dnf-duel.webp"
     },
     {
       "id": "doors-paradox",
@@ -1114,8 +1114,8 @@
         "Point-and-click",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/doors-paradox.webp",
+      "backgroundUrl": "./backgrounds/doors-paradox.webp"
     },
     {
       "id": "dragon-age-inquisition-game-of-the-year-edition",
@@ -1142,8 +1142,8 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dream-of-the-star-haven.webp",
+      "backgroundUrl": "./backgrounds/dream-of-the-star-haven.webp"
     },
     {
       "id": "dying-light-enhanced-edition",
@@ -1157,8 +1157,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dying-light-enhanced-edition.webp",
+      "backgroundUrl": "./backgrounds/dying-light-enhanced-edition.webp"
     },
     {
       "id": "dying-light-the-bozak",
@@ -1184,8 +1184,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/dying-light-the-following.webp",
+      "backgroundUrl": "./backgrounds/dying-light-the-following.webp"
     },
     {
       "id": "earthlock",
@@ -1201,8 +1201,8 @@
         "Role-playing (RPG)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/earthlock.webp",
+      "backgroundUrl": "./backgrounds/earthlock.webp"
     },
     {
       "id": "the-elder-scrolls-online",
@@ -1216,8 +1216,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-elder-scrolls-online.webp",
+      "backgroundUrl": "./backgrounds/the-elder-scrolls-online.webp"
     },
     {
       "id": "encased",
@@ -1234,8 +1234,8 @@
         "Strategy",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/encased.webp",
+      "backgroundUrl": "./backgrounds/encased.webp"
     },
     {
       "id": "escape-academy",
@@ -1250,8 +1250,8 @@
         "Puzzle",
         "Visual Novel"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/escape-academy.webp",
+      "backgroundUrl": "./backgrounds/escape-academy.webp"
     },
     {
       "id": "the-escapists",
@@ -1270,8 +1270,8 @@
         "Strategy",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-escapists.webp",
+      "backgroundUrl": "./backgrounds/the-escapists.webp"
     },
     {
       "id": "europa-universalis-iv",
@@ -1286,8 +1286,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/europa-universalis-iv.webp",
+      "backgroundUrl": "./backgrounds/europa-universalis-iv.webp"
     },
     {
       "id": "evil-dead-the-game",
@@ -1300,8 +1300,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/evil-dead-the-game.webp",
+      "backgroundUrl": "./backgrounds/evil-dead-the-game.webp"
     },
     {
       "id": "the-evil-within-2",
@@ -1316,7 +1316,7 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/the-evil-within-2.webp",
       "backgroundUrl": ""
     },
     {
@@ -1333,8 +1333,8 @@
         "Shooter",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/eximius-seize-the-frontline.webp",
+      "backgroundUrl": "./backgrounds/eximius-seize-the-frontline.webp"
     },
     {
       "id": "f-i-s-t-forged-in-shadow-torch",
@@ -1348,8 +1348,8 @@
         "Adventure",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/f-i-s-t-forged-in-shadow-torch.webp",
+      "backgroundUrl": "./backgrounds/f-i-s-t-forged-in-shadow-torch.webp"
     },
     {
       "id": "the-falconeer",
@@ -1366,8 +1366,8 @@
         "Shooter",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-falconeer.webp",
+      "backgroundUrl": "./backgrounds/the-falconeer.webp"
     },
     {
       "id": "fallout-2-a-post-nuclear-role-playing-game",
@@ -1382,8 +1382,8 @@
         "Role-playing (RPG)",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/fallout-2-a-post-nuclear-role-playing-game.webp",
+      "backgroundUrl": "./backgrounds/fallout-2-a-post-nuclear-role-playing-game.webp"
     },
     {
       "id": "fallout-3-game-of-the-year-edition",
@@ -1398,8 +1398,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/fallout-3-game-of-the-year-edition.webp",
+      "backgroundUrl": "./backgrounds/fallout-3-game-of-the-year-edition.webp"
     },
     {
       "id": "fallout-new-vegas-courier-s-stash",
@@ -1487,8 +1487,8 @@
         "Tactical",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/fallout-tactics-brotherhood-of-steel.webp",
+      "backgroundUrl": "./backgrounds/fallout-tactics-brotherhood-of-steel.webp"
     },
     {
       "id": "fallout-a-post-nuclear-role-playing-game",
@@ -1502,8 +1502,8 @@
         "Role-playing (RPG)",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/fallout-a-post-nuclear-role-playing-game.webp",
+      "backgroundUrl": "./backgrounds/fallout-a-post-nuclear-role-playing-game.webp"
     },
     {
       "id": "fallout-new-vegas",
@@ -1517,8 +1517,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/fallout-new-vegas.webp",
+      "backgroundUrl": "./backgrounds/fallout-new-vegas.webp"
     },
     {
       "id": "the-first-templar-special-edition",
@@ -1531,8 +1531,8 @@
       "genres": [
         "Adventure"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-first-templar-special-edition.webp",
+      "backgroundUrl": "./backgrounds/the-first-templar-special-edition.webp"
     },
     {
       "id": "five-nights-at-freddy-s-into-the-pit",
@@ -1547,8 +1547,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/five-nights-at-freddy-s-into-the-pit.webp",
+      "backgroundUrl": "./backgrounds/five-nights-at-freddy-s-into-the-pit.webp"
     },
     {
       "id": "flashback",
@@ -1562,8 +1562,8 @@
         "Indie",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/flashback.webp",
+      "backgroundUrl": "./backgrounds/flashback.webp"
     },
     {
       "id": "flatout",
@@ -1577,8 +1577,8 @@
         "Racing",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/flatout.webp",
+      "backgroundUrl": "./backgrounds/flatout.webp"
     },
     {
       "id": "the-forest-quartet",
@@ -1594,8 +1594,8 @@
         "Music",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-forest-quartet.webp",
+      "backgroundUrl": "./backgrounds/the-forest-quartet.webp"
     },
     {
       "id": "galactic-civilizations-iii",
@@ -1611,8 +1611,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/galactic-civilizations-iii.webp",
+      "backgroundUrl": "./backgrounds/galactic-civilizations-iii.webp"
     },
     {
       "id": "galactic-civilizations-iii-test-branch",
@@ -1628,8 +1628,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/galactic-civilizations-iii-test-branch.webp",
+      "backgroundUrl": "./backgrounds/galactic-civilizations-iii-test-branch.webp"
     },
     {
       "id": "a-game-of-thrones-the-board-game-digital-edition",
@@ -1643,8 +1643,8 @@
         "Card & Board Game",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/a-game-of-thrones-the-board-game-digital-edition.webp",
+      "backgroundUrl": "./backgrounds/a-game-of-thrones-the-board-game-digital-edition.webp"
     },
     {
       "id": "genshin-impact",
@@ -1658,8 +1658,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/genshin-impact.webp",
+      "backgroundUrl": "./backgrounds/genshin-impact.webp"
     },
     {
       "id": "ghost-of-a-tale",
@@ -1675,8 +1675,8 @@
         "Puzzle",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ghost-of-a-tale.webp",
+      "backgroundUrl": "./backgrounds/ghost-of-a-tale.webp"
     },
     {
       "id": "ghostrunner",
@@ -1691,8 +1691,8 @@
         "Platform",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ghostrunner.webp",
+      "backgroundUrl": "./backgrounds/ghostrunner.webp"
     },
     {
       "id": "ghostrunner-2",
@@ -1708,8 +1708,8 @@
         "Platform",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ghostrunner-2.webp",
+      "backgroundUrl": "./backgrounds/ghostrunner-2.webp"
     },
     {
       "id": "ghostwire-tokyo",
@@ -1722,8 +1722,8 @@
       "genres": [
         "Adventure"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ghostwire-tokyo.webp",
+      "backgroundUrl": "./backgrounds/ghostwire-tokyo.webp"
     },
     {
       "id": "ghostwire-tokyo-spider-s-thread-soundtrack",
@@ -1751,8 +1751,8 @@
         "Hack and slash/Beat 'em up",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/gigabash.webp",
+      "backgroundUrl": "./backgrounds/gigabash.webp"
     },
     {
       "id": "gigantic-rampage-edition",
@@ -1765,8 +1765,8 @@
       "genres": [
         "MOBA"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/gigantic-rampage-edition.webp",
+      "backgroundUrl": "./backgrounds/gigantic-rampage-edition.webp"
     },
     {
       "id": "gigapocalypse",
@@ -1782,8 +1782,8 @@
         "Indie",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/gigapocalypse.webp",
+      "backgroundUrl": "./backgrounds/gigapocalypse.webp"
     },
     {
       "id": "godfall",
@@ -1797,8 +1797,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/godfall.webp",
+      "backgroundUrl": "./backgrounds/godfall.webp"
     },
     {
       "id": "gods-will-fall",
@@ -1813,8 +1813,8 @@
         "Fighting",
         "Hack and slash/Beat 'em up"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/gods-will-fall.webp",
+      "backgroundUrl": "./backgrounds/gods-will-fall.webp"
     },
     {
       "id": "golden-light",
@@ -1828,8 +1828,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/golden-light.webp",
+      "backgroundUrl": "./backgrounds/golden-light.webp"
     },
     {
       "id": "guacamelee-2",
@@ -1846,8 +1846,8 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/guacamelee-2.webp",
+      "backgroundUrl": "./backgrounds/guacamelee-2.webp"
     },
     {
       "id": "guacamelee-super-turbo-championship-edition",
@@ -1864,8 +1864,8 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/guacamelee-super-turbo-championship-edition.webp",
+      "backgroundUrl": "./backgrounds/guacamelee-super-turbo-championship-edition.webp"
     },
     {
       "id": "guild-of-dungeoneering",
@@ -1883,8 +1883,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/guild-of-dungeoneering.webp",
+      "backgroundUrl": "./backgrounds/guild-of-dungeoneering.webp"
     },
     {
       "id": "half-life-2",
@@ -1897,8 +1897,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/half-life-2.webp",
+      "backgroundUrl": "./backgrounds/half-life-2.webp"
     },
     {
       "id": "half-life-2-deathmatch",
@@ -1911,8 +1911,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/half-life-2-deathmatch.webp",
+      "backgroundUrl": "./backgrounds/half-life-2-deathmatch.webp"
     },
     {
       "id": "half-life-deathmatch-source",
@@ -1925,8 +1925,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/half-life-deathmatch-source.webp",
+      "backgroundUrl": "./backgrounds/half-life-deathmatch-source.webp"
     },
     {
       "id": "happy-game",
@@ -1942,8 +1942,8 @@
         "Point-and-click",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/happy-game.webp",
+      "backgroundUrl": "./backgrounds/happy-game.webp"
     },
     {
       "id": "hd-wallpaper",
@@ -1971,8 +1971,8 @@
         "Simulator",
         "Visual Novel"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/heart-fragment.webp",
+      "backgroundUrl": "./backgrounds/heart-fragment.webp"
     },
     {
       "id": "hell-let-loose",
@@ -1988,8 +1988,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/hell-let-loose.webp",
+      "backgroundUrl": "./backgrounds/hell-let-loose.webp"
     },
     {
       "id": "hogwarts-legacy",
@@ -2003,8 +2003,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/hogwarts-legacy.webp",
+      "backgroundUrl": "./backgrounds/hogwarts-legacy.webp"
     },
     {
       "id": "hogwarts-legacy-creator-kit",
@@ -2032,8 +2032,8 @@
         "Racing",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/horizon-chase-turbo.webp",
+      "backgroundUrl": "./backgrounds/horizon-chase-turbo.webp"
     },
     {
       "id": "hot-wheels-unleashed",
@@ -2047,8 +2047,8 @@
         "Arcade",
         "Racing"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/hot-wheels-unleashed.webp",
+      "backgroundUrl": "./backgrounds/hot-wheels-unleashed.webp"
     },
     {
       "id": "human-resource-machine",
@@ -2064,8 +2064,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/human-resource-machine.webp",
+      "backgroundUrl": "./backgrounds/human-resource-machine.webp"
     },
     {
       "id": "idle-champions-of-the-forgotten-realms",
@@ -2080,8 +2080,8 @@
         "Indie",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/idle-champions-of-the-forgotten-realms.webp",
+      "backgroundUrl": "./backgrounds/idle-champions-of-the-forgotten-realms.webp"
     },
     {
       "id": "in-sound-mind",
@@ -2098,8 +2098,8 @@
         "Puzzle",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/in-sound-mind.webp",
+      "backgroundUrl": "./backgrounds/in-sound-mind.webp"
     },
     {
       "id": "in-truck-driving",
@@ -2113,8 +2113,8 @@
         "Racing",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/in-truck-driving.webp",
+      "backgroundUrl": "./backgrounds/in-truck-driving.webp"
     },
     {
       "id": "industria",
@@ -2130,8 +2130,8 @@
         "Puzzle",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/industria.webp",
+      "backgroundUrl": "./backgrounds/industria.webp"
     },
     {
       "id": "infinifactory",
@@ -2146,8 +2146,8 @@
         "Puzzle",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/infinifactory.webp",
+      "backgroundUrl": "./backgrounds/infinifactory.webp"
     },
     {
       "id": "insurmountable",
@@ -2163,8 +2163,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/insurmountable.webp",
+      "backgroundUrl": "./backgrounds/insurmountable.webp"
     },
     {
       "id": "invincible-presents-atom-eve",
@@ -2179,8 +2179,8 @@
         "Role-playing (RPG)",
         "Visual Novel"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/invincible-presents-atom-eve.webp",
+      "backgroundUrl": "./backgrounds/invincible-presents-atom-eve.webp"
     },
     {
       "id": "jitsu-squad",
@@ -2197,8 +2197,8 @@
         "Hack and slash/Beat 'em up",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/jitsu-squad.webp",
+      "backgroundUrl": "./backgrounds/jitsu-squad.webp"
     },
     {
       "id": "jotun-valhalla-edition",
@@ -2224,8 +2224,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/jurassic-world-evolution-2.webp",
+      "backgroundUrl": "./backgrounds/jurassic-world-evolution-2.webp"
     },
     {
       "id": "just-die-already",
@@ -2241,8 +2241,8 @@
         "Platform",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/just-die-already.webp",
+      "backgroundUrl": "./backgrounds/just-die-already.webp"
     },
     {
       "id": "keo",
@@ -2256,8 +2256,8 @@
         "Indie",
         "Racing"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/keo.webp",
+      "backgroundUrl": "./backgrounds/keo.webp"
     },
     {
       "id": "kid-a-mnesia-exhibition",
@@ -2271,8 +2271,8 @@
         "Adventure",
         "Music"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/kid-a-mnesia-exhibition.webp",
+      "backgroundUrl": "./backgrounds/kid-a-mnesia-exhibition.webp"
     },
     {
       "id": "kill-knight",
@@ -2287,8 +2287,8 @@
         "Indie",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/kill-knight.webp",
+      "backgroundUrl": "./backgrounds/kill-knight.webp"
     },
     {
       "id": "killing-floor-2",
@@ -2301,8 +2301,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/killing-floor-2.webp",
+      "backgroundUrl": "./backgrounds/killing-floor-2.webp"
     },
     {
       "id": "killingfloor2beta",
@@ -2328,8 +2328,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/kingdom-come-deliverance.webp",
+      "backgroundUrl": "./backgrounds/kingdom-come-deliverance.webp"
     },
     {
       "id": "knightfall-a-daring-journey",
@@ -2343,8 +2343,8 @@
         "Indie",
         "Racing"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/knightfall-a-daring-journey.webp",
+      "backgroundUrl": "./backgrounds/knightfall-a-daring-journey.webp"
     },
     {
       "id": "lacuna-a-sci-fi-noir-adventure",
@@ -2359,8 +2359,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/lacuna-a-sci-fi-noir-adventure.webp",
+      "backgroundUrl": "./backgrounds/lacuna-a-sci-fi-noir-adventure.webp"
     },
     {
       "id": "the-last-stand-aftermath",
@@ -2375,8 +2375,8 @@
         "Indie",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-last-stand-aftermath.webp",
+      "backgroundUrl": "./backgrounds/the-last-stand-aftermath.webp"
     },
     {
       "id": "lego-star-wars-the-skywalker-saga",
@@ -2390,8 +2390,8 @@
         "Adventure",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/lego-star-wars-the-skywalker-saga.webp",
+      "backgroundUrl": "./backgrounds/lego-star-wars-the-skywalker-saga.webp"
     },
     {
       "id": "limbo",
@@ -2404,7 +2404,7 @@
       "genres": [
         "Adventure"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/limbo.webp",
       "backgroundUrl": ""
     },
     {
@@ -2422,8 +2422,8 @@
         "Role-playing (RPG)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/lisa-the-joyful-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/lisa-the-joyful-definitive-edition.webp"
     },
     {
       "id": "lisa-the-painful-definitive-edition",
@@ -2439,8 +2439,8 @@
         "Role-playing (RPG)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/lisa-the-painful-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/lisa-the-painful-definitive-edition.webp"
     },
     {
       "id": "loop-hero",
@@ -2457,8 +2457,8 @@
         "Role-playing (RPG)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/loop-hero.webp",
+      "backgroundUrl": "./backgrounds/loop-hero.webp"
     },
     {
       "id": "the-lord-of-the-rings-return-to-moria",
@@ -2472,8 +2472,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-lord-of-the-rings-return-to-moria.webp",
+      "backgroundUrl": "./backgrounds/the-lord-of-the-rings-return-to-moria.webp"
     },
     {
       "id": "lost-castle",
@@ -2490,8 +2490,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/lost-castle.webp",
+      "backgroundUrl": "./backgrounds/lost-castle.webp"
     },
     {
       "id": "love",
@@ -2504,7 +2504,7 @@
       "genres": [
         "Platform"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/love.webp",
       "backgroundUrl": ""
     },
     {
@@ -2521,8 +2521,8 @@
         "Racing",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mafia.webp",
+      "backgroundUrl": "./backgrounds/mafia.webp"
     },
     {
       "id": "mages-of-mystralia",
@@ -2536,8 +2536,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mages-of-mystralia.webp",
+      "backgroundUrl": "./backgrounds/mages-of-mystralia.webp"
     },
     {
       "id": "maid-of-sker",
@@ -2551,8 +2551,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/maid-of-sker.webp",
+      "backgroundUrl": "./backgrounds/maid-of-sker.webp"
     },
     {
       "id": "maneater",
@@ -2567,8 +2567,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/maneater.webp",
+      "backgroundUrl": "./backgrounds/maneater.webp"
     },
     {
       "id": "marvel-s-guardians-of-the-galaxy",
@@ -2583,8 +2583,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/marvel-s-guardians-of-the-galaxy.webp",
+      "backgroundUrl": "./backgrounds/marvel-s-guardians-of-the-galaxy.webp"
     },
     {
       "id": "marvel-s-guardians-of-the-galaxy-social-lord-outfit",
@@ -2611,8 +2611,8 @@
         "Strategy",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/marvel-s-midnight-suns.webp",
+      "backgroundUrl": "./backgrounds/marvel-s-midnight-suns.webp"
     },
     {
       "id": "melvor-idle",
@@ -2629,8 +2629,8 @@
         "Point-and-click",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/melvor-idle.webp",
+      "backgroundUrl": "./backgrounds/melvor-idle.webp"
     },
     {
       "id": "metro-last-light-redux",
@@ -2645,8 +2645,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/metro-last-light-redux.webp",
+      "backgroundUrl": "./backgrounds/metro-last-light-redux.webp"
     },
     {
       "id": "metro-last-light-complete-edition",
@@ -2659,8 +2659,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/metro-last-light-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/metro-last-light-complete-edition.webp"
     },
     {
       "id": "midnight-ghost-hunt",
@@ -2673,8 +2673,8 @@
       "genres": [
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/midnight-ghost-hunt.webp",
+      "backgroundUrl": "./backgrounds/midnight-ghost-hunt.webp"
     },
     {
       "id": "mighty-fight-federation",
@@ -2689,8 +2689,8 @@
         "Fighting",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mighty-fight-federation.webp",
+      "backgroundUrl": "./backgrounds/mighty-fight-federation.webp"
     },
     {
       "id": "model-builder",
@@ -2704,8 +2704,8 @@
         "Indie",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/model-builder.webp",
+      "backgroundUrl": "./backgrounds/model-builder.webp"
     },
     {
       "id": "mordhau",
@@ -2720,8 +2720,8 @@
         "Hack and slash/Beat 'em up",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mordhau.webp",
+      "backgroundUrl": "./backgrounds/mordhau.webp"
     },
     {
       "id": "mortal-shell",
@@ -2735,8 +2735,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mortal-shell.webp",
+      "backgroundUrl": "./backgrounds/mortal-shell.webp"
     },
     {
       "id": "mortal-shell-tech-beta",
@@ -2776,8 +2776,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/moving-out.webp",
+      "backgroundUrl": "./backgrounds/moving-out.webp"
     },
     {
       "id": "murder-by-numbers",
@@ -2792,8 +2792,8 @@
         "Puzzle",
         "Visual Novel"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/murder-by-numbers.webp",
+      "backgroundUrl": "./backgrounds/murder-by-numbers.webp"
     },
     {
       "id": "mutant-year-zero-road-to-eden",
@@ -2810,8 +2810,8 @@
         "Tactical",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/mutant-year-zero-road-to-eden.webp",
+      "backgroundUrl": "./backgrounds/mutant-year-zero-road-to-eden.webp"
     },
     {
       "id": "my-time-at-sandrock",
@@ -2827,8 +2827,8 @@
         "Role-playing (RPG)",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/my-time-at-sandrock.webp",
+      "backgroundUrl": "./backgrounds/my-time-at-sandrock.webp"
     },
     {
       "id": "my-time-at-sandrock-multiplayer",
@@ -2857,8 +2857,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/neon-abyss.webp",
+      "backgroundUrl": "./backgrounds/neon-abyss.webp"
     },
     {
       "id": "never-alone-kisima-ingitchuna",
@@ -2874,8 +2874,8 @@
         "Platform",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/never-alone-kisima-ingitchuna.webp",
+      "backgroundUrl": "./backgrounds/never-alone-kisima-ingitchuna.webp"
     },
     {
       "id": "nioh-the-complete-edition",
@@ -2889,8 +2889,8 @@
         "Hack and slash/Beat 'em up",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/nioh-the-complete-edition.webp",
+      "backgroundUrl": "./backgrounds/nioh-the-complete-edition.webp"
     },
     {
       "id": "ogu-and-the-secret-forest",
@@ -2904,8 +2904,8 @@
         "Adventure",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ogu-and-the-secret-forest.webp",
+      "backgroundUrl": "./backgrounds/ogu-and-the-secret-forest.webp"
     },
     {
       "id": "the-operator",
@@ -2922,8 +2922,8 @@
         "Puzzle",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-operator.webp",
+      "backgroundUrl": "./backgrounds/the-operator.webp"
     },
     {
       "id": "orcs-must-die-3",
@@ -2940,8 +2940,8 @@
         "Shooter",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/orcs-must-die-3.webp",
+      "backgroundUrl": "./backgrounds/orcs-must-die-3.webp"
     },
     {
       "id": "out-of-line",
@@ -2957,8 +2957,8 @@
         "Platform",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/out-of-line.webp",
+      "backgroundUrl": "./backgrounds/out-of-line.webp"
     },
     {
       "id": "the-outer-worlds",
@@ -2973,8 +2973,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-outer-worlds.webp",
+      "backgroundUrl": "./backgrounds/the-outer-worlds.webp"
     },
     {
       "id": "the-outer-worlds-spacer-s-choice-edition",
@@ -2989,8 +2989,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-outer-worlds-spacer-s-choice-edition.webp",
+      "backgroundUrl": "./backgrounds/the-outer-worlds-spacer-s-choice-edition.webp"
     },
     {
       "id": "paradigm",
@@ -3005,8 +3005,8 @@
         "Indie",
         "Point-and-click"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/paradigm.webp",
+      "backgroundUrl": "./backgrounds/paradigm.webp"
     },
     {
       "id": "pathfinder-kingmaker-enhanced-plus-edition",
@@ -3020,8 +3020,8 @@
         "Role-playing (RPG)",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/pathfinder-kingmaker-enhanced-plus-edition.webp",
+      "backgroundUrl": "./backgrounds/pathfinder-kingmaker-enhanced-plus-edition.webp"
     },
     {
       "id": "payday-2",
@@ -3036,8 +3036,8 @@
         "Shooter",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/payday-2.webp",
+      "backgroundUrl": "./backgrounds/payday-2.webp"
     },
     {
       "id": "phantom-project",
@@ -3050,8 +3050,8 @@
       "genres": [
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/phantom-project.webp",
+      "backgroundUrl": "./backgrounds/phantom-project.webp"
     },
     {
       "id": "a-plague-tale-innocence",
@@ -3065,8 +3065,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/a-plague-tale-innocence.webp",
+      "backgroundUrl": "./backgrounds/a-plague-tale-innocence.webp"
     },
     {
       "id": "predecessor",
@@ -3092,8 +3092,8 @@
         "Arcade",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/press-any-button.webp",
+      "backgroundUrl": "./backgrounds/press-any-button.webp"
     },
     {
       "id": "prey",
@@ -3109,8 +3109,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/prey.webp",
+      "backgroundUrl": "./backgrounds/prey.webp"
     },
     {
       "id": "prison-architect",
@@ -3126,8 +3126,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/prison-architect.webp",
+      "backgroundUrl": "./backgrounds/prison-architect.webp"
     },
     {
       "id": "rc-revolution-high-voltage",
@@ -3143,8 +3143,8 @@
         "Racing",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/rc-revolution-high-voltage.webp",
+      "backgroundUrl": "./backgrounds/rc-revolution-high-voltage.webp"
     },
     {
       "id": "redout-enhanced-edition",
@@ -3171,8 +3171,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/relicta.webp",
+      "backgroundUrl": "./backgrounds/relicta.webp"
     },
     {
       "id": "remnant-from-the-ashes",
@@ -3187,8 +3187,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/remnant-from-the-ashes.webp",
+      "backgroundUrl": "./backgrounds/remnant-from-the-ashes.webp"
     },
     {
       "id": "ring-of-pain",
@@ -3205,8 +3205,8 @@
         "Role-playing (RPG)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/ring-of-pain.webp",
+      "backgroundUrl": "./backgrounds/ring-of-pain.webp"
     },
     {
       "id": "rise-of-the-tomb-raider-20-year-celebration",
@@ -3221,8 +3221,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/rise-of-the-tomb-raider-20-year-celebration.webp",
+      "backgroundUrl": "./backgrounds/rise-of-the-tomb-raider-20-year-celebration.webp"
     },
     {
       "id": "riverbond",
@@ -3237,8 +3237,8 @@
         "Arcade",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/riverbond.webp",
+      "backgroundUrl": "./backgrounds/riverbond.webp"
     },
     {
       "id": "rocket-league",
@@ -3253,8 +3253,8 @@
         "Racing",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/rocket-league.webp",
+      "backgroundUrl": "./backgrounds/rocket-league.webp"
     },
     {
       "id": "rogue-legacy",
@@ -3268,7 +3268,7 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/rogue-legacy.webp",
       "backgroundUrl": ""
     },
     {
@@ -3287,8 +3287,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/sail-forth.webp",
+      "backgroundUrl": "./backgrounds/sail-forth.webp"
     },
     {
       "id": "saints-row",
@@ -3302,8 +3302,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/saints-row.webp",
+      "backgroundUrl": "./backgrounds/saints-row.webp"
     },
     {
       "id": "saints-row-iv-re-elected",
@@ -3317,8 +3317,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/saints-row-iv-re-elected.webp",
+      "backgroundUrl": "./backgrounds/saints-row-iv-re-elected.webp"
     },
     {
       "id": "saints-row-the-third-remastered",
@@ -3333,8 +3333,8 @@
         "Racing",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/saints-row-the-third-remastered.webp",
+      "backgroundUrl": "./backgrounds/saints-row-the-third-remastered.webp"
     },
     {
       "id": "salt-and-sanctuary",
@@ -3350,8 +3350,8 @@
         "Platform",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/salt-and-sanctuary.webp",
+      "backgroundUrl": "./backgrounds/salt-and-sanctuary.webp"
     },
     {
       "id": "samorost-3",
@@ -3367,8 +3367,8 @@
         "Point-and-click",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/samorost-3.webp",
+      "backgroundUrl": "./backgrounds/samorost-3.webp"
     },
     {
       "id": "saturnalia",
@@ -3382,8 +3382,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/saturnalia.webp",
+      "backgroundUrl": "./backgrounds/saturnalia.webp"
     },
     {
       "id": "sea-of-stars-sunset-edition",
@@ -3398,8 +3398,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/sea-of-stars-sunset-edition.webp",
+      "backgroundUrl": "./backgrounds/sea-of-stars-sunset-edition.webp"
     },
     {
       "id": "second-extinction",
@@ -3412,8 +3412,8 @@
       "genres": [
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/second-extinction.webp",
+      "backgroundUrl": "./backgrounds/second-extinction.webp"
     },
     {
       "id": "selections-of-titan-art-book",
@@ -3439,8 +3439,8 @@
         "Indie",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/severed-steel.webp",
+      "backgroundUrl": "./backgrounds/severed-steel.webp"
     },
     {
       "id": "severed-steel-artbook",
@@ -3466,8 +3466,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/shadow-of-the-tomb-raider-definitive-edition.webp",
+      "backgroundUrl": "./backgrounds/shadow-of-the-tomb-raider-definitive-edition.webp"
     },
     {
       "id": "sheltered",
@@ -3483,8 +3483,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/sheltered.webp",
+      "backgroundUrl": "./backgrounds/sheltered.webp"
     },
     {
       "id": "shenmue-3",
@@ -3500,7 +3500,7 @@
         "Hack and slash/Beat 'em up",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
+      "coverUrl": "./covers/shenmue-3.webp",
       "backgroundUrl": ""
     },
     {
@@ -3516,8 +3516,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/sid-meier-s-civilization-vi.webp",
+      "backgroundUrl": "./backgrounds/sid-meier-s-civilization-vi.webp"
     },
     {
       "id": "sifu",
@@ -3532,8 +3532,8 @@
         "Hack and slash/Beat 'em up",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/sifu.webp",
+      "backgroundUrl": "./backgrounds/sifu.webp"
     },
     {
       "id": "the-silent-age",
@@ -3550,8 +3550,8 @@
         "Puzzle",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-silent-age.webp",
+      "backgroundUrl": "./backgrounds/the-silent-age.webp"
     },
     {
       "id": "snakebird-complete",
@@ -3566,8 +3566,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/snakebird-complete.webp",
+      "backgroundUrl": "./backgrounds/snakebird-complete.webp"
     },
     {
       "id": "soulstice",
@@ -3582,8 +3582,8 @@
         "Hack and slash/Beat 'em up",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/soulstice.webp",
+      "backgroundUrl": "./backgrounds/soulstice.webp"
     },
     {
       "id": "south-of-the-circle",
@@ -3597,8 +3597,8 @@
         "Adventure",
         "Point-and-click"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/south-of-the-circle.webp",
+      "backgroundUrl": "./backgrounds/south-of-the-circle.webp"
     },
     {
       "id": "the-spirit-and-the-mouse",
@@ -3614,8 +3614,8 @@
         "Platform",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-spirit-and-the-mouse.webp",
+      "backgroundUrl": "./backgrounds/the-spirit-and-the-mouse.webp"
     },
     {
       "id": "star-wars-the-old-republic",
@@ -3628,8 +3628,8 @@
       "genres": [
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/star-wars-the-old-republic.webp",
+      "backgroundUrl": "./backgrounds/star-wars-the-old-republic.webp"
     },
     {
       "id": "the-stone-of-madness",
@@ -3647,8 +3647,8 @@
         "Strategy",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-stone-of-madness.webp",
+      "backgroundUrl": "./backgrounds/the-stone-of-madness.webp"
     },
     {
       "id": "styx-shards-of-darkness",
@@ -3662,8 +3662,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/styx-shards-of-darkness.webp",
+      "backgroundUrl": "./backgrounds/styx-shards-of-darkness.webp"
     },
     {
       "id": "submerged-hidden-depths",
@@ -3677,8 +3677,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/submerged-hidden-depths.webp",
+      "backgroundUrl": "./backgrounds/submerged-hidden-depths.webp"
     },
     {
       "id": "surviving-the-aftermath",
@@ -3692,8 +3692,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/surviving-the-aftermath.webp",
+      "backgroundUrl": "./backgrounds/surviving-the-aftermath.webp"
     },
     {
       "id": "syberia",
@@ -3708,8 +3708,8 @@
         "Point-and-click",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/syberia.webp",
+      "backgroundUrl": "./backgrounds/syberia.webp"
     },
     {
       "id": "syberia-2",
@@ -3724,8 +3724,8 @@
         "Point-and-click",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/syberia-2.webp",
+      "backgroundUrl": "./backgrounds/syberia-2.webp"
     },
     {
       "id": "system-shock-2-25th-anniversary-remaster",
@@ -3741,8 +3741,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/system-shock-2-25th-anniversary-remaster.webp",
+      "backgroundUrl": "./backgrounds/system-shock-2-25th-anniversary-remaster.webp"
     },
     {
       "id": "tandem-a-tale-of-shadows",
@@ -3758,8 +3758,8 @@
         "Platform",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tandem-a-tale-of-shadows.webp",
+      "backgroundUrl": "./backgrounds/tandem-a-tale-of-shadows.webp"
     },
     {
       "id": "tell-me-why",
@@ -3772,8 +3772,8 @@
       "genres": [
         "Adventure"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tell-me-why.webp",
+      "backgroundUrl": "./backgrounds/tell-me-why.webp"
     },
     {
       "id": "terraforming-mars",
@@ -3787,8 +3787,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/terraforming-mars.webp",
+      "backgroundUrl": "./backgrounds/terraforming-mars.webp"
     },
     {
       "id": "thehunter-call-of-the-wild",
@@ -3805,8 +3805,8 @@
         "Sport",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/thehunter-call-of-the-wild.webp",
+      "backgroundUrl": "./backgrounds/thehunter-call-of-the-wild.webp"
     },
     {
       "id": "thief",
@@ -3820,8 +3820,8 @@
         "Adventure",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/thief.webp",
+      "backgroundUrl": "./backgrounds/thief.webp"
     },
     {
       "id": "tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure",
@@ -3836,8 +3836,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure.webp",
+      "backgroundUrl": "./backgrounds/tiny-tina-s-assault-on-dragon-keep-a-wonderlands-one-shot-adventure.webp"
     },
     {
       "id": "tiny-tina-s-wonderlands",
@@ -3852,8 +3852,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tiny-tina-s-wonderlands.webp",
+      "backgroundUrl": "./backgrounds/tiny-tina-s-wonderlands.webp"
     },
     {
       "id": "toem",
@@ -3868,8 +3868,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/toem.webp",
+      "backgroundUrl": "./backgrounds/toem.webp"
     },
     {
       "id": "tomb-raider-game-of-the-year-edition",
@@ -3885,8 +3885,8 @@
         "Puzzle",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tomb-raider-game-of-the-year-edition.webp",
+      "backgroundUrl": "./backgrounds/tomb-raider-game-of-the-year-edition.webp"
     },
     {
       "id": "tomb-raider-i-iii-remastered-starring-lara-croft",
@@ -3914,8 +3914,8 @@
         "Strategy",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/total-war-warhammer.webp",
+      "backgroundUrl": "./backgrounds/total-war-warhammer.webp"
     },
     {
       "id": "total-war-warhammer-iii",
@@ -3929,8 +3929,8 @@
         "Real Time Strategy (RTS)",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/total-war-warhammer-iii.webp",
+      "backgroundUrl": "./backgrounds/total-war-warhammer-iii.webp"
     },
     {
       "id": "tropico-4",
@@ -3945,8 +3945,8 @@
         "Simulator",
         "Strategy"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/tropico-4.webp",
+      "backgroundUrl": "./backgrounds/tropico-4.webp"
     },
     {
       "id": "turnip-boy-commits-tax-evasion",
@@ -3962,8 +3962,8 @@
         "Puzzle",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/turnip-boy-commits-tax-evasion.webp",
+      "backgroundUrl": "./backgrounds/turnip-boy-commits-tax-evasion.webp"
     },
     {
       "id": "vampire-survivors",
@@ -3979,8 +3979,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/vampire-survivors.webp",
+      "backgroundUrl": "./backgrounds/vampire-survivors.webp"
     },
     {
       "id": "vampyr",
@@ -3994,8 +3994,8 @@
         "Adventure",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/vampyr.webp",
+      "backgroundUrl": "./backgrounds/vampyr.webp"
     },
     {
       "id": "the-vanishing-of-ethan-carter",
@@ -4010,8 +4010,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-vanishing-of-ethan-carter.webp",
+      "backgroundUrl": "./backgrounds/the-vanishing-of-ethan-carter.webp"
     },
     {
       "id": "the-vanishing-of-ethan-carter-redux",
@@ -4025,8 +4025,8 @@
         "Adventure",
         "Indie"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/the-vanishing-of-ethan-carter-redux.webp",
+      "backgroundUrl": "./backgrounds/the-vanishing-of-ethan-carter-redux.webp"
     },
     {
       "id": "warhammer-40-000-mechanicus-standard-edition",
@@ -4054,8 +4054,8 @@
         "Role-playing (RPG)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/warhammer-vermintide-2.webp",
+      "backgroundUrl": "./backgrounds/warhammer-vermintide-2.webp"
     },
     {
       "id": "we-were-here-together",
@@ -4070,8 +4070,8 @@
         "Indie",
         "Puzzle"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/we-were-here-together.webp",
+      "backgroundUrl": "./backgrounds/we-were-here-together.webp"
     },
     {
       "id": "while-true-learn",
@@ -4086,8 +4086,8 @@
         "Puzzle",
         "Simulator"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/while-true-learn.webp",
+      "backgroundUrl": "./backgrounds/while-true-learn.webp"
     },
     {
       "id": "wild-card-football",
@@ -4102,8 +4102,8 @@
         "Simulator",
         "Sport"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/wild-card-football.webp",
+      "backgroundUrl": "./backgrounds/wild-card-football.webp"
     },
     {
       "id": "wildcat-gun-machine",
@@ -4119,8 +4119,8 @@
         "Real Time Strategy (RTS)",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/wildcat-gun-machine.webp",
+      "backgroundUrl": "./backgrounds/wildcat-gun-machine.webp"
     },
     {
       "id": "windbound",
@@ -4135,8 +4135,8 @@
         "Indie",
         "Role-playing (RPG)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/windbound.webp",
+      "backgroundUrl": "./backgrounds/windbound.webp"
     },
     {
       "id": "wolfenstein-the-new-order",
@@ -4151,8 +4151,8 @@
         "Puzzle",
         "Shooter"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/wolfenstein-the-new-order.webp",
+      "backgroundUrl": "./backgrounds/wolfenstein-the-new-order.webp"
     },
     {
       "id": "wonder-boy-the-dragons-trap",
@@ -4180,8 +4180,8 @@
         "Simulator",
         "Tactical"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/world-of-warships.webp",
+      "backgroundUrl": "./backgrounds/world-of-warships.webp"
     },
     {
       "id": "xcom-2",
@@ -4198,8 +4198,8 @@
         "Tactical",
         "Turn-based strategy (TBS)"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/xcom-2.webp",
+      "backgroundUrl": "./backgrounds/xcom-2.webp"
     },
     {
       "id": "yooka-laylee-and-the-impossible-lair",
@@ -4214,8 +4214,8 @@
         "Indie",
         "Platform"
       ],
-      "coverUrl": "",
-      "backgroundUrl": ""
+      "coverUrl": "./covers/yooka-laylee-and-the-impossible-lair.webp",
+      "backgroundUrl": "./backgrounds/yooka-laylee-and-the-impossible-lair.webp"
     },
     {
       "id": "redacted",

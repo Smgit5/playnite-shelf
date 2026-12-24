@@ -3,6 +3,7 @@ setlocal
 cd /d "D:\Programming\Development\playnite-shelf"
 
 set "EXPORT_FILE=D:\Programming\Development\playnite-shelf\sync\playnite-library.json"
+set "MEDIA_ROOT=%APPDATA%\Playnite\library\files"
 set "STAMP_FILE=D:\Programming\Development\playnite-shelf\sync\.last_export_ts"
 
 if not exist "%EXPORT_FILE%" (
@@ -19,7 +20,7 @@ if "%CUR_TS%"=="%PREV_TS%" (
   exit /b 0
 )
 
-python .\sync\build_library.py --input "%EXPORT_FILE%" --out-dir ".\web\dist-local"
+python .\sync\build_library.py --input "%EXPORT_FILE%" --media-root "%MEDIA_ROOT%" --out-dir ".\web\dist-local"
 if errorlevel 1 exit /b %errorlevel%
 
 > "%STAMP_FILE%" echo %CUR_TS%

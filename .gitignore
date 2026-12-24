@@ -1,5 +1,6 @@
 # Local Playnite raw export (optional - remove this line if you want it backed up in Git)
 sync/playnite-library.json
+sync/.last_export_ts
 
 # Python cache & virtual environments
 __pycache__/
